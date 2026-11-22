@@ -699,13 +699,16 @@ def decode_clause(c: Clause, d: Dictionary, lang: str = "ja", eff: Optional[int]
             if f"{noun}{slot}" in tpl and k < len(args) and args[k].startswith(noun.strip()):
                 tpl = tpl.replace(f"{noun}{slot}", slot)
     pat = re.compile(r"[ABC]" if lang == "ja" else r"\b[ABC]\b")
-    text = pat.sub(lambda m: args["ABC".index(m.group())], tpl)
-    if c.neg and c.neg > 0 and lang == "ja":   # スロット否定: その項を「…ではない別のもの」に置き換えて読む
+    if c.neg and c.neg > 0 and lang == "ja":   # スロット否定: その項を「…ではない別のもの」に置き換えて読む(置換の前に行う)
         args = list(args)
         args[c.neg - 1] = f"({args[c.neg - 1]}ではない別のもの)"
+    text = pat.sub(lambda m: args["ABC".index(m.group())], tpl)
+    if c.neg == 0 and not inline_neg:          # 全体否定(neg は 0 なので `if c.neg` では判定できない)
+        text += "、ということはない" if lang == "ja" else " (negated)"
+    elif c.neg and lang == "ja":
+        text += f"(第{c.neg}項の否定)"
     elif c.neg:
-        text += (f"(第{c.neg}項の否定)" if lang == "ja"
-                 else f" (but slot {c.neg} is not {args[c.neg - 1]}, something else)")
+        text += f" (but slot {c.neg} is not {args[c.neg - 1]}, something else)"
     if c.tense:
         text = f"({TENSE[lang][c.tense]}) {text}"
     if not top:
