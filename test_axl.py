@@ -281,6 +281,21 @@ class TestDecode(unittest.TestCase):
         c = d.feed(".mab {-kqa kin7 @4} {nad U2 kin2} @8")
         self.assertIn("伝播後4", axl.decode(d, c, "ja"))
 
+class TestJaTense(unittest.TestCase):
+    def test_inflect(self):
+        cases = [("決定する", "<", "決定した"), ("決定する", "*", "決定している"), ("決定する", "^", "決定してしまった"),
+                 ("決定する", ">", "決定するだろう"), ("食べる", "<", "食べた"), ("待つ", "<", "待った"),
+                 ("好む", "<", "好んだ"), ("聞く", "<", "聞いた"), ("防ぐ", "<", "防いだ"), ("知っている", "<", "知っていた"),
+                 ("終わる", "<", "終わった"), ("小さい", "<", "小さかった")]
+        for p, t, want in cases:
+            self.assertEqual(axl.ja_inflect(p, t), want, (p, t))
+
+    def test_decode_conjugates(self):
+        d = doc()
+        c = d.feed(".kab< U1 kin7")
+        self.assertIn("計算した", axl.decode(d, c, "ja"))
+        self.assertNotIn("(過去)", axl.decode(d, c, "ja"))
+
 
 if __name__ == "__main__":
     unittest.main()

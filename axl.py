@@ -678,6 +678,64 @@ def ja_negate(p: str) -> str:
         return p[:-1] + "ではない"
     return p + "ではない"
 
+
+_ICHIDAN_PREV = set("えけせてねへめれげぜでべぺいきしちにひみりぎじぢびぴ") | set("見出")
+_GODAN_TE = {"う": "って", "つ": "って", "る": "って", "む": "んで", "ぬ": "んで", "ぶ": "んで",
+             "く": "いて", "ぐ": "いで", "す": "して"}
+
+
+def _ja_te(p: str) -> Optional[str]:
+    """辞書形の動詞 -> て形(語幹+て/で)。動詞でなければ None。"""
+    if p.endswith("する"):
+        return p[:-2] + "して"
+    if p.endswith("来る"):
+        return p[:-2] + "来て"
+    if p.endswith("る") and len(p) > 1 and p[-2] in _ICHIDAN_PREV:
+        return p[:-1] + "て"
+    if p and p[-1] in _GODAN_TE and (p[-1] != "い"):
+        return p[:-1] + _GODAN_TE[p[-1]]
+    return None
+
+
+def _ja_ta(te: str) -> str:
+    return te[:-1] + ("だ" if te.endswith("で") else "た")
+
+
+def ja_inflect(p: str, tense: str) -> Optional[str]:
+    """文末の述語 p(辞書形・否定形・形容詞)に時制を付ける。付けられなければ None(呼び出し側が注記にする)。
+    < 過去 -> 〜た / * 進行中 -> 〜ている / ^ 完了 -> 〜てしまった / > 未来 -> 〜だろう"""
+    if tense == ">":
+        return p + "だろう"
+    if p.endswith("ない"):                              # 否定形: 過去のみ
+        return p[:-2] + "なかった" if tense == "<" else None
+    if p.endswith("ている"):                            # 知っている, 疲れている
+        return {"<": p[:-2] + "いた", "*": p, "^": p[:-2] + "しまった"}.get(tense)
+    if p.endswith("である") or p.endswith("ある"):
+        if tense == "<":
+            return p[:-2] + "あった"
+        return None
+    if p.endswith("だ"):
+        return p[:-1] + "だった" if tense == "<" else None
+    if p.endswith("い") and not p.endswith(("たい",)) and p[-2:-1] not in ("え", "け", "せ", "て", "ね", "れ", "べ", "め"):
+        return p[:-1] + "かった" if tense == "<" else None   # 形容詞(小さい 等)
+    te = _ja_te(p)
+    if te is None:
+        return None
+    if tense == "<":
+        return _ja_ta(te)
+    if tense == "*":
+        return te + "いる"
+    if tense == "^":
+        return te + "しまった"
+    return None
+
+
+def _ja_split_predicate(tpl: str):
+    """テンプレート末尾の述語部分(最後の助詞のあと)を (前, 述語) に分ける。"""
+    m = re.search(r"[^ABCはがをにへとでのよりから]+$", tpl)
+    return (tpl[:m.start()], m.group()) if m else (tpl, "")
+
+
 def decode_clause(c: Clause, d: Dictionary, lang: str = "ja", eff: Optional[int] = None, top=True) -> str:
     w = d.words[c.root]
     args = [render_term(a, d, lang) for a in c.args]
@@ -698,6 +756,12 @@ def decode_clause(c: Clause, d: Dictionary, lang: str = "ja", eff: Optional[int]
         for k, slot in enumerate("ABC"):
             if f"{noun}{slot}" in tpl and k < len(args) and args[k].startswith(noun.strip()):
                 tpl = tpl.replace(f"{noun}{slot}", slot)
+    conj = False
+    if c.tense and lang == "ja" and not c.neg:          # 時制は述語の活用で表す(注記だけだと判定員が現在・未来と読む)
+        head, pred = _ja_split_predicate(tpl)
+        out_p = ja_inflect(pred, c.tense) if pred else None
+        if out_p:
+            tpl, conj = head + out_p, True
     pat = re.compile(r"[ABC]" if lang == "ja" else r"\b[ABC]\b")
     if c.neg and c.neg > 0 and lang == "ja":   # スロット否定: その項を「…ではない別のもの」に置き換えて読む(置換の前に行う)
         args = list(args)
@@ -709,7 +773,7 @@ def decode_clause(c: Clause, d: Dictionary, lang: str = "ja", eff: Optional[int]
         text += f"(第{c.neg}項の否定)"
     elif c.neg:
         text += f" (but slot {c.neg} is not {args[c.neg - 1]}, something else)"
-    if c.tense:
+    if c.tense and not conj:
         text = f"({TENSE[lang][c.tense]}) {text}"
     if not top:
         if c.conf is not None:

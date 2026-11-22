@@ -1,0 +1,8 @@
+__pycache__
+*.pyc
+
+smoke.jsonl
+enc.jsonl
+enc_rej.jsonl
+c.jsonl
+c2.jsonl
