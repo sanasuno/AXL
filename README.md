@@ -1,4 +1,4 @@
-# AXL(ASCII Compact Language)設計仕様 v0.1 と辞書 v0.1
+# AXL(ASCII Compact Language)設計仕様
 
 Nov 20, 2026 · @さなすの
 
