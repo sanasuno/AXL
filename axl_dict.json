@@ -1,0 +1,2885 @@
+{
+ "meta": {
+  "language": "AXL",
+  "dict_version": "0.2",
+  "dict_hash": "6687",
+  "count": 351,
+  "domains": {
+   "a": {
+    "ja": "存在・状態",
+    "en": "Existence/State"
+   },
+   "b": {
+    "ja": "身体・生物",
+    "en": "Body/Life"
+   },
+   "c": {
+    "ja": "認知・思考",
+    "en": "Cognition"
+   },
+   "d": {
+    "ja": "通信・言語",
+    "en": "Communication/Language"
+   },
+   "e": {
+    "ja": "感情・評価",
+    "en": "Emotion/Evaluation"
+   },
+   "f": {
+    "ja": "空間・移動",
+    "en": "Space/Motion"
+   },
+   "g": {
+    "ja": "時間",
+    "en": "Time"
+   },
+   "h": {
+    "ja": "量・数学",
+    "en": "Quantity/Math"
+   },
+   "i": {
+    "ja": "物体・物質",
+    "en": "Object/Matter"
+   },
+   "j": {
+    "ja": "社会・関係・主体",
+    "en": "Society/Agent"
+   },
+   "k": {
+    "ja": "計算・情報",
+    "en": "Computation/Information"
+   },
+   "l": {
+    "ja": "論理・比較",
+    "en": "Logic/Comparison"
+   },
+   "m": {
+    "ja": "因果・変化",
+    "en": "Causation/Change"
+   },
+   "n": {
+    "ja": "制御・操作",
+    "en": "Control/Operation"
+   },
+   "o": {
+    "ja": "環境・自然",
+    "en": "Environment/Nature"
+   },
+   "p": {
+    "ja": "経済・資源",
+    "en": "Economy/Resources"
+   }
+  },
+  "reserved_domains": "q-z"
+ },
+ "words": [
+  {
+   "root": "aba",
+   "pos": "P",
+   "domain": "a",
+   "arity": 2,
+   "gloss_ja": "AはBである",
+   "gloss_en": "A is B (copula)"
+  },
+  {
+   "root": "abb",
+   "pos": "P",
+   "domain": "a",
+   "arity": 2,
+   "gloss_ja": "AはBを持つ",
+   "gloss_en": "A has B"
+  },
+  {
+   "root": "abc",
+   "pos": "P",
+   "domain": "a",
+   "arity": 2,
+   "gloss_ja": "AはBの一部である",
+   "gloss_en": "A is part of B"
+  },
+  {
+   "root": "abd",
+   "pos": "P",
+   "domain": "a",
+   "arity": 2,
+   "gloss_ja": "AはBを含む",
+   "gloss_en": "A contains B"
+  },
+  {
+   "root": "abe",
+   "pos": "P",
+   "domain": "a",
+   "arity": 1,
+   "gloss_ja": "Aは存在する",
+   "gloss_en": "A exists"
+  },
+  {
+   "root": "abf",
+   "pos": "P",
+   "domain": "a",
+   "arity": 1,
+   "gloss_ja": "Aは始まる",
+   "gloss_en": "A begins"
+  },
+  {
+   "root": "abg",
+   "pos": "P",
+   "domain": "a",
+   "arity": 1,
+   "gloss_ja": "Aは終わる",
+   "gloss_en": "A ends"
+  },
+  {
+   "root": "abh",
+   "pos": "P",
+   "domain": "a",
+   "arity": 2,
+   "gloss_ja": "AはBに属する",
+   "gloss_en": "A belongs to B"
+  },
+  {
+   "root": "aia",
+   "pos": "N",
+   "domain": "a",
+   "arity": 0,
+   "gloss_ja": "事物",
+   "gloss_en": "thing"
+  },
+  {
+   "root": "aib",
+   "pos": "N",
+   "domain": "a",
+   "arity": 0,
+   "gloss_ja": "集合",
+   "gloss_en": "set"
+  },
+  {
+   "root": "aic",
+   "pos": "N",
+   "domain": "a",
+   "arity": 0,
+   "gloss_ja": "部分",
+   "gloss_en": "part"
+  },
+  {
+   "root": "aid",
+   "pos": "N",
+   "domain": "a",
+   "arity": 0,
+   "gloss_ja": "状態",
+   "gloss_en": "state"
+  },
+  {
+   "root": "aie",
+   "pos": "N",
+   "domain": "a",
+   "arity": 0,
+   "gloss_ja": "種類",
+   "gloss_en": "kind"
+  },
+  {
+   "root": "aqa",
+   "pos": "M",
+   "domain": "a",
+   "arity": 1,
+   "gloss_ja": "新しい",
+   "gloss_en": "new"
+  },
+  {
+   "root": "aqb",
+   "pos": "M",
+   "domain": "a",
+   "arity": 1,
+   "gloss_ja": "古い",
+   "gloss_en": "old"
+  },
+  {
+   "root": "aqc",
+   "pos": "M",
+   "domain": "a",
+   "arity": 1,
+   "gloss_ja": "空の",
+   "gloss_en": "empty"
+  },
+  {
+   "root": "aqd",
+   "pos": "M",
+   "domain": "a",
+   "arity": 1,
+   "gloss_ja": "唯一の",
+   "gloss_en": "unique"
+  },
+  {
+   "root": "aqe",
+   "pos": "M",
+   "domain": "a",
+   "arity": 1,
+   "gloss_ja": "一般的な",
+   "gloss_en": "common"
+  },
+  {
+   "root": "aqf",
+   "pos": "M",
+   "domain": "a",
+   "arity": 1,
+   "gloss_ja": "稀な",
+   "gloss_en": "rare"
+  },
+  {
+   "root": "baa",
+   "pos": "P",
+   "domain": "b",
+   "arity": 1,
+   "gloss_ja": "Aは生存する",
+   "gloss_en": "A lives"
+  },
+  {
+   "root": "bab",
+   "pos": "P",
+   "domain": "b",
+   "arity": 1,
+   "gloss_ja": "Aは死ぬ",
+   "gloss_en": "A dies"
+  },
+  {
+   "root": "bac",
+   "pos": "P",
+   "domain": "b",
+   "arity": 1,
+   "gloss_ja": "Aは成長する",
+   "gloss_en": "A grows"
+  },
+  {
+   "root": "bad",
+   "pos": "P",
+   "domain": "b",
+   "arity": 2,
+   "gloss_ja": "AはBを食べる",
+   "gloss_en": "A eats B"
+  },
+  {
+   "root": "bae",
+   "pos": "P",
+   "domain": "b",
+   "arity": 1,
+   "gloss_ja": "Aは眠る",
+   "gloss_en": "A sleeps"
+  },
+  {
+   "root": "baf",
+   "pos": "P",
+   "domain": "b",
+   "arity": 2,
+   "gloss_ja": "AはBを見る",
+   "gloss_en": "A sees B"
+  },
+  {
+   "root": "bag",
+   "pos": "P",
+   "domain": "b",
+   "arity": 2,
+   "gloss_ja": "AはBを聞く",
+   "gloss_en": "A hears B"
+  },
+  {
+   "root": "bah",
+   "pos": "P",
+   "domain": "b",
+   "arity": 2,
+   "gloss_ja": "AはBを感じ取る",
+   "gloss_en": "A senses B"
+  },
+  {
+   "root": "bia",
+   "pos": "N",
+   "domain": "b",
+   "arity": 0,
+   "gloss_ja": "生物",
+   "gloss_en": "organism"
+  },
+  {
+   "root": "bib",
+   "pos": "N",
+   "domain": "b",
+   "arity": 0,
+   "gloss_ja": "身体",
+   "gloss_en": "body"
+  },
+  {
+   "root": "bic",
+   "pos": "N",
+   "domain": "b",
+   "arity": 0,
+   "gloss_ja": "脳",
+   "gloss_en": "brain"
+  },
+  {
+   "root": "bid",
+   "pos": "N",
+   "domain": "b",
+   "arity": 0,
+   "gloss_ja": "動物",
+   "gloss_en": "animal"
+  },
+  {
+   "root": "bie",
+   "pos": "N",
+   "domain": "b",
+   "arity": 0,
+   "gloss_ja": "植物",
+   "gloss_en": "plant"
+  },
+  {
+   "root": "bqa",
+   "pos": "M",
+   "domain": "b",
+   "arity": 1,
+   "gloss_ja": "生きている",
+   "gloss_en": "alive"
+  },
+  {
+   "root": "bqb",
+   "pos": "M",
+   "domain": "b",
+   "arity": 1,
+   "gloss_ja": "健康な",
+   "gloss_en": "healthy"
+  },
+  {
+   "root": "bqc",
+   "pos": "M",
+   "domain": "b",
+   "arity": 1,
+   "gloss_ja": "強い",
+   "gloss_en": "strong"
+  },
+  {
+   "root": "bqd",
+   "pos": "M",
+   "domain": "b",
+   "arity": 1,
+   "gloss_ja": "弱い",
+   "gloss_en": "weak"
+  },
+  {
+   "root": "bqe",
+   "pos": "M",
+   "domain": "b",
+   "arity": 1,
+   "gloss_ja": "若い",
+   "gloss_en": "young"
+  },
+  {
+   "root": "bqf",
+   "pos": "M",
+   "domain": "b",
+   "arity": 1,
+   "gloss_ja": "疲れた",
+   "gloss_en": "tired"
+  },
+  {
+   "root": "caa",
+   "pos": "P",
+   "domain": "c",
+   "arity": 2,
+   "gloss_ja": "AはBを信じる",
+   "gloss_en": "A believes B"
+  },
+  {
+   "root": "cab",
+   "pos": "P",
+   "domain": "c",
+   "arity": 2,
+   "gloss_ja": "AはBを考える",
+   "gloss_en": "A thinks about B"
+  },
+  {
+   "root": "cac",
+   "pos": "P",
+   "domain": "c",
+   "arity": 2,
+   "gloss_ja": "AはBを理解する",
+   "gloss_en": "A understands B"
+  },
+  {
+   "root": "cad",
+   "pos": "P",
+   "domain": "c",
+   "arity": 2,
+   "gloss_ja": "AはBを知っている",
+   "gloss_en": "A knows B"
+  },
+  {
+   "root": "cae",
+   "pos": "P",
+   "domain": "c",
+   "arity": 2,
+   "gloss_ja": "AはBを学習する",
+   "gloss_en": "A learns B"
+  },
+  {
+   "root": "caf",
+   "pos": "P",
+   "domain": "c",
+   "arity": 2,
+   "gloss_ja": "AはBを記憶する",
+   "gloss_en": "A remembers B"
+  },
+  {
+   "root": "cag",
+   "pos": "P",
+   "domain": "c",
+   "arity": 2,
+   "gloss_ja": "AはBを決定する",
+   "gloss_en": "A decides B"
+  },
+  {
+   "root": "cah",
+   "pos": "P",
+   "domain": "c",
+   "arity": 2,
+   "gloss_ja": "AはBを予測する",
+   "gloss_en": "A predicts B"
+  },
+  {
+   "root": "cak",
+   "pos": "P",
+   "domain": "c",
+   "arity": 3,
+   "gloss_ja": "AはBからCを推論する",
+   "gloss_en": "A infers C from B"
+  },
+  {
+   "root": "cia",
+   "pos": "N",
+   "domain": "c",
+   "arity": 0,
+   "gloss_ja": "知識",
+   "gloss_en": "knowledge"
+  },
+  {
+   "root": "cib",
+   "pos": "N",
+   "domain": "c",
+   "arity": 0,
+   "gloss_ja": "信念",
+   "gloss_en": "belief"
+  },
+  {
+   "root": "cic",
+   "pos": "N",
+   "domain": "c",
+   "arity": 0,
+   "gloss_ja": "目標",
+   "gloss_en": "goal"
+  },
+  {
+   "root": "cid",
+   "pos": "N",
+   "domain": "c",
+   "arity": 0,
+   "gloss_ja": "計画",
+   "gloss_en": "plan"
+  },
+  {
+   "root": "cie",
+   "pos": "N",
+   "domain": "c",
+   "arity": 0,
+   "gloss_ja": "仮説",
+   "gloss_en": "hypothesis"
+  },
+  {
+   "root": "cif",
+   "pos": "N",
+   "domain": "c",
+   "arity": 0,
+   "gloss_ja": "理由",
+   "gloss_en": "reason"
+  },
+  {
+   "root": "cqa",
+   "pos": "M",
+   "domain": "c",
+   "arity": 1,
+   "gloss_ja": "確実な",
+   "gloss_en": "certain"
+  },
+  {
+   "root": "cqb",
+   "pos": "M",
+   "domain": "c",
+   "arity": 1,
+   "gloss_ja": "不確実な",
+   "gloss_en": "uncertain"
+  },
+  {
+   "root": "cqc",
+   "pos": "M",
+   "domain": "c",
+   "arity": 1,
+   "gloss_ja": "明確な",
+   "gloss_en": "clear"
+  },
+  {
+   "root": "cqd",
+   "pos": "M",
+   "domain": "c",
+   "arity": 1,
+   "gloss_ja": "曖昧な",
+   "gloss_en": "ambiguous"
+  },
+  {
+   "root": "cqe",
+   "pos": "M",
+   "domain": "c",
+   "arity": 1,
+   "gloss_ja": "重要な",
+   "gloss_en": "important"
+  },
+  {
+   "root": "cqf",
+   "pos": "M",
+   "domain": "c",
+   "arity": 1,
+   "gloss_ja": "関連のある",
+   "gloss_en": "relevant"
+  },
+  {
+   "root": "daa",
+   "pos": "P",
+   "domain": "d",
+   "arity": 3,
+   "gloss_ja": "AはBにCを尋ねる",
+   "gloss_en": "A asks B about C"
+  },
+  {
+   "root": "dab",
+   "pos": "P",
+   "domain": "d",
+   "arity": 3,
+   "gloss_ja": "AはBにCを言う",
+   "gloss_en": "A tells B that C"
+  },
+  {
+   "root": "dac",
+   "pos": "P",
+   "domain": "d",
+   "arity": 3,
+   "gloss_ja": "AはBにCを答える",
+   "gloss_en": "A answers C to B"
+  },
+  {
+   "root": "dad",
+   "pos": "P",
+   "domain": "d",
+   "arity": 3,
+   "gloss_ja": "AはBにCを命じる",
+   "gloss_en": "A orders B to do C"
+  },
+  {
+   "root": "dae",
+   "pos": "P",
+   "domain": "d",
+   "arity": 3,
+   "gloss_ja": "AはBにCを約束する",
+   "gloss_en": "A promises C to B"
+  },
+  {
+   "root": "daf",
+   "pos": "P",
+   "domain": "d",
+   "arity": 3,
+   "gloss_ja": "AはBにCを通知する",
+   "gloss_en": "A notifies B of C"
+  },
+  {
+   "root": "dag",
+   "pos": "P",
+   "domain": "d",
+   "arity": 2,
+   "gloss_ja": "AはBに同意する",
+   "gloss_en": "A agrees with B"
+  },
+  {
+   "root": "dah",
+   "pos": "P",
+   "domain": "d",
+   "arity": 2,
+   "gloss_ja": "AはBを拒否する",
+   "gloss_en": "A refuses B"
+  },
+  {
+   "root": "dai",
+   "pos": "P",
+   "domain": "d",
+   "arity": 3,
+   "gloss_ja": "AはBにCを説明する",
+   "gloss_en": "A explains C to B"
+  },
+  {
+   "root": "dia",
+   "pos": "N",
+   "domain": "d",
+   "arity": 0,
+   "gloss_ja": "言語",
+   "gloss_en": "language"
+  },
+  {
+   "root": "dib",
+   "pos": "N",
+   "domain": "d",
+   "arity": 0,
+   "gloss_ja": "文",
+   "gloss_en": "sentence"
+  },
+  {
+   "root": "dic",
+   "pos": "N",
+   "domain": "d",
+   "arity": 0,
+   "gloss_ja": "名前",
+   "gloss_en": "name"
+  },
+  {
+   "root": "did",
+   "pos": "N",
+   "domain": "d",
+   "arity": 0,
+   "gloss_ja": "応答",
+   "gloss_en": "response"
+  },
+  {
+   "root": "die",
+   "pos": "N",
+   "domain": "d",
+   "arity": 0,
+   "gloss_ja": "要求",
+   "gloss_en": "request"
+  },
+  {
+   "root": "dim",
+   "pos": "N",
+   "domain": "d",
+   "arity": 0,
+   "gloss_ja": "メッセージ",
+   "gloss_en": "message"
+  },
+  {
+   "root": "dqa",
+   "pos": "M",
+   "domain": "d",
+   "arity": 1,
+   "gloss_ja": "公開の",
+   "gloss_en": "public"
+  },
+  {
+   "root": "dqb",
+   "pos": "M",
+   "domain": "d",
+   "arity": 1,
+   "gloss_ja": "秘密の",
+   "gloss_en": "secret"
+  },
+  {
+   "root": "dqc",
+   "pos": "M",
+   "domain": "d",
+   "arity": 1,
+   "gloss_ja": "緊急の",
+   "gloss_en": "urgent"
+  },
+  {
+   "root": "dqd",
+   "pos": "M",
+   "domain": "d",
+   "arity": 1,
+   "gloss_ja": "簡潔な",
+   "gloss_en": "concise"
+  },
+  {
+   "root": "dqe",
+   "pos": "M",
+   "domain": "d",
+   "arity": 1,
+   "gloss_ja": "詳細な",
+   "gloss_en": "detailed"
+  },
+  {
+   "root": "dqf",
+   "pos": "M",
+   "domain": "d",
+   "arity": 1,
+   "gloss_ja": "丁寧な",
+   "gloss_en": "polite"
+  },
+  {
+   "root": "eaa",
+   "pos": "P",
+   "domain": "e",
+   "arity": 2,
+   "gloss_ja": "AはBを好む",
+   "gloss_en": "A likes B"
+  },
+  {
+   "root": "eab",
+   "pos": "P",
+   "domain": "e",
+   "arity": 2,
+   "gloss_ja": "AはBを嫌う",
+   "gloss_en": "A dislikes B"
+  },
+  {
+   "root": "eac",
+   "pos": "P",
+   "domain": "e",
+   "arity": 2,
+   "gloss_ja": "AはBを望む",
+   "gloss_en": "A wants B"
+  },
+  {
+   "root": "ead",
+   "pos": "P",
+   "domain": "e",
+   "arity": 2,
+   "gloss_ja": "AはBを恐れる",
+   "gloss_en": "A fears B"
+  },
+  {
+   "root": "eae",
+   "pos": "P",
+   "domain": "e",
+   "arity": 2,
+   "gloss_ja": "AはBを評価する",
+   "gloss_en": "A evaluates B"
+  },
+  {
+   "root": "eaf",
+   "pos": "P",
+   "domain": "e",
+   "arity": 2,
+   "gloss_ja": "AはBを推奨する",
+   "gloss_en": "A recommends B"
+  },
+  {
+   "root": "eag",
+   "pos": "P",
+   "domain": "e",
+   "arity": 2,
+   "gloss_ja": "AはBに満足する",
+   "gloss_en": "A is satisfied with B"
+  },
+  {
+   "root": "eah",
+   "pos": "P",
+   "domain": "e",
+   "arity": 2,
+   "gloss_ja": "AはBを心配する",
+   "gloss_en": "A worries about B"
+  },
+  {
+   "root": "eia",
+   "pos": "N",
+   "domain": "e",
+   "arity": 0,
+   "gloss_ja": "感情",
+   "gloss_en": "emotion"
+  },
+  {
+   "root": "eib",
+   "pos": "N",
+   "domain": "e",
+   "arity": 0,
+   "gloss_ja": "価値",
+   "gloss_en": "value"
+  },
+  {
+   "root": "eic",
+   "pos": "N",
+   "domain": "e",
+   "arity": 0,
+   "gloss_ja": "危険",
+   "gloss_en": "risk"
+  },
+  {
+   "root": "eid",
+   "pos": "N",
+   "domain": "e",
+   "arity": 0,
+   "gloss_ja": "利益",
+   "gloss_en": "benefit"
+  },
+  {
+   "root": "eie",
+   "pos": "N",
+   "domain": "e",
+   "arity": 0,
+   "gloss_ja": "害",
+   "gloss_en": "harm"
+  },
+  {
+   "root": "eqa",
+   "pos": "M",
+   "domain": "e",
+   "arity": 1,
+   "gloss_ja": "良い",
+   "gloss_en": "good"
+  },
+  {
+   "root": "eqb",
+   "pos": "M",
+   "domain": "e",
+   "arity": 1,
+   "gloss_ja": "悪い",
+   "gloss_en": "bad"
+  },
+  {
+   "root": "eqc",
+   "pos": "M",
+   "domain": "e",
+   "arity": 1,
+   "gloss_ja": "安全な",
+   "gloss_en": "safe"
+  },
+  {
+   "root": "eqd",
+   "pos": "M",
+   "domain": "e",
+   "arity": 1,
+   "gloss_ja": "危険な",
+   "gloss_en": "dangerous"
+  },
+  {
+   "root": "eqe",
+   "pos": "M",
+   "domain": "e",
+   "arity": 1,
+   "gloss_ja": "有用な",
+   "gloss_en": "useful"
+  },
+  {
+   "root": "eqf",
+   "pos": "M",
+   "domain": "e",
+   "arity": 1,
+   "gloss_ja": "必要な",
+   "gloss_en": "necessary"
+  },
+  {
+   "root": "eqg",
+   "pos": "M",
+   "domain": "e",
+   "arity": 1,
+   "gloss_ja": "美しい",
+   "gloss_en": "beautiful"
+  },
+  {
+   "root": "faa",
+   "pos": "P",
+   "domain": "f",
+   "arity": 2,
+   "gloss_ja": "AはBへ移動する",
+   "gloss_en": "A moves to B"
+  },
+  {
+   "root": "fab",
+   "pos": "P",
+   "domain": "f",
+   "arity": 3,
+   "gloss_ja": "AはBを場所Cへ移動させる",
+   "gloss_en": "A moves B to place C"
+  },
+  {
+   "root": "fac",
+   "pos": "P",
+   "domain": "f",
+   "arity": 2,
+   "gloss_ja": "AはBに入る",
+   "gloss_en": "A enters B"
+  },
+  {
+   "root": "fad",
+   "pos": "P",
+   "domain": "f",
+   "arity": 2,
+   "gloss_ja": "AはBから出る",
+   "gloss_en": "A exits B"
+  },
+  {
+   "root": "fae",
+   "pos": "P",
+   "domain": "f",
+   "arity": 2,
+   "gloss_ja": "AはBと接続する",
+   "gloss_en": "A connects to B"
+  },
+  {
+   "root": "faf",
+   "pos": "P",
+   "domain": "f",
+   "arity": 2,
+   "gloss_ja": "AはBから分離する",
+   "gloss_en": "A separates from B"
+  },
+  {
+   "root": "fag",
+   "pos": "P",
+   "domain": "f",
+   "arity": 2,
+   "gloss_ja": "AはBに位置する",
+   "gloss_en": "A is located at B"
+  },
+  {
+   "root": "fah",
+   "pos": "P",
+   "domain": "f",
+   "arity": 2,
+   "gloss_ja": "AはBを通過する",
+   "gloss_en": "A passes through B"
+  },
+  {
+   "root": "fia",
+   "pos": "N",
+   "domain": "f",
+   "arity": 0,
+   "gloss_ja": "経路",
+   "gloss_en": "path"
+  },
+  {
+   "root": "fib",
+   "pos": "N",
+   "domain": "f",
+   "arity": 0,
+   "gloss_ja": "方向",
+   "gloss_en": "direction"
+  },
+  {
+   "root": "fic",
+   "pos": "N",
+   "domain": "f",
+   "arity": 0,
+   "gloss_ja": "境界",
+   "gloss_en": "boundary"
+  },
+  {
+   "root": "fid",
+   "pos": "N",
+   "domain": "f",
+   "arity": 0,
+   "gloss_ja": "領域",
+   "gloss_en": "region"
+  },
+  {
+   "root": "fin",
+   "pos": "N",
+   "domain": "f",
+   "arity": 0,
+   "gloss_ja": "場所",
+   "gloss_en": "place"
+  },
+  {
+   "root": "fqa",
+   "pos": "M",
+   "domain": "f",
+   "arity": 1,
+   "gloss_ja": "近い",
+   "gloss_en": "near"
+  },
+  {
+   "root": "fqb",
+   "pos": "M",
+   "domain": "f",
+   "arity": 1,
+   "gloss_ja": "遠い",
+   "gloss_en": "far"
+  },
+  {
+   "root": "fqc",
+   "pos": "M",
+   "domain": "f",
+   "arity": 1,
+   "gloss_ja": "内側の",
+   "gloss_en": "inner"
+  },
+  {
+   "root": "fqd",
+   "pos": "M",
+   "domain": "f",
+   "arity": 1,
+   "gloss_ja": "外側の",
+   "gloss_en": "outer"
+  },
+  {
+   "root": "fqe",
+   "pos": "M",
+   "domain": "f",
+   "arity": 1,
+   "gloss_ja": "上の",
+   "gloss_en": "upper"
+  },
+  {
+   "root": "fqf",
+   "pos": "M",
+   "domain": "f",
+   "arity": 1,
+   "gloss_ja": "下の",
+   "gloss_en": "lower"
+  },
+  {
+   "root": "gaa",
+   "pos": "P",
+   "domain": "g",
+   "arity": 2,
+   "gloss_ja": "AはBを待つ",
+   "gloss_en": "A waits for B"
+  },
+  {
+   "root": "gab",
+   "pos": "P",
+   "domain": "g",
+   "arity": 2,
+   "gloss_ja": "AはBに先行する",
+   "gloss_en": "A precedes B"
+  },
+  {
+   "root": "gac",
+   "pos": "P",
+   "domain": "g",
+   "arity": 2,
+   "gloss_ja": "AはBに後続する",
+   "gloss_en": "A follows B"
+  },
+  {
+   "root": "gad",
+   "pos": "P",
+   "domain": "g",
+   "arity": 2,
+   "gloss_ja": "AはBと同時に起こる",
+   "gloss_en": "A is simultaneous with B"
+  },
+  {
+   "root": "gae",
+   "pos": "P",
+   "domain": "g",
+   "arity": 1,
+   "gloss_ja": "Aは繰り返される",
+   "gloss_en": "A repeats"
+  },
+  {
+   "root": "gaf",
+   "pos": "P",
+   "domain": "g",
+   "arity": 2,
+   "gloss_ja": "AはBを遅らせる",
+   "gloss_en": "A delays B"
+  },
+  {
+   "root": "gag",
+   "pos": "P",
+   "domain": "g",
+   "arity": 1,
+   "gloss_ja": "Aは期限切れになる",
+   "gloss_en": "A expires"
+  },
+  {
+   "root": "gah",
+   "pos": "P",
+   "domain": "g",
+   "arity": 2,
+   "gloss_ja": "AはBに間に合う",
+   "gloss_en": "A is in time for B"
+  },
+  {
+   "root": "gia",
+   "pos": "N",
+   "domain": "g",
+   "arity": 0,
+   "gloss_ja": "期間",
+   "gloss_en": "duration"
+  },
+  {
+   "root": "gib",
+   "pos": "N",
+   "domain": "g",
+   "arity": 0,
+   "gloss_ja": "現在",
+   "gloss_en": "present"
+  },
+  {
+   "root": "gic",
+   "pos": "N",
+   "domain": "g",
+   "arity": 0,
+   "gloss_ja": "過去",
+   "gloss_en": "past"
+  },
+  {
+   "root": "gid",
+   "pos": "N",
+   "domain": "g",
+   "arity": 0,
+   "gloss_ja": "未来",
+   "gloss_en": "future"
+  },
+  {
+   "root": "gie",
+   "pos": "N",
+   "domain": "g",
+   "arity": 0,
+   "gloss_ja": "頻度",
+   "gloss_en": "frequency"
+  },
+  {
+   "root": "gin",
+   "pos": "N",
+   "domain": "g",
+   "arity": 0,
+   "gloss_ja": "時点",
+   "gloss_en": "time point"
+  },
+  {
+   "root": "gqa",
+   "pos": "M",
+   "domain": "g",
+   "arity": 1,
+   "gloss_ja": "早い",
+   "gloss_en": "early"
+  },
+  {
+   "root": "gqb",
+   "pos": "M",
+   "domain": "g",
+   "arity": 1,
+   "gloss_ja": "遅い",
+   "gloss_en": "late"
+  },
+  {
+   "root": "gqc",
+   "pos": "M",
+   "domain": "g",
+   "arity": 1,
+   "gloss_ja": "定期的な",
+   "gloss_en": "periodic"
+  },
+  {
+   "root": "gqd",
+   "pos": "M",
+   "domain": "g",
+   "arity": 1,
+   "gloss_ja": "一時的な",
+   "gloss_en": "temporary"
+  },
+  {
+   "root": "gqe",
+   "pos": "M",
+   "domain": "g",
+   "arity": 1,
+   "gloss_ja": "永続的な",
+   "gloss_en": "permanent"
+  },
+  {
+   "root": "gqf",
+   "pos": "M",
+   "domain": "g",
+   "arity": 1,
+   "gloss_ja": "最新の",
+   "gloss_en": "latest"
+  },
+  {
+   "root": "haa",
+   "pos": "P",
+   "domain": "h",
+   "arity": 2,
+   "gloss_ja": "AはBより小さい",
+   "gloss_en": "A is less than B"
+  },
+  {
+   "root": "hab",
+   "pos": "P",
+   "domain": "h",
+   "arity": 3,
+   "gloss_ja": "AはBとCの和である",
+   "gloss_en": "A = B + C"
+  },
+  {
+   "root": "hac",
+   "pos": "P",
+   "domain": "h",
+   "arity": 2,
+   "gloss_ja": "AはBより大きい",
+   "gloss_en": "A is greater than B"
+  },
+  {
+   "root": "had",
+   "pos": "P",
+   "domain": "h",
+   "arity": 3,
+   "gloss_ja": "AはBとCの差である",
+   "gloss_en": "A = B - C"
+  },
+  {
+   "root": "hae",
+   "pos": "P",
+   "domain": "h",
+   "arity": 3,
+   "gloss_ja": "AはBとCの積である",
+   "gloss_en": "A = B * C"
+  },
+  {
+   "root": "haf",
+   "pos": "P",
+   "domain": "h",
+   "arity": 3,
+   "gloss_ja": "AはBとCの商である",
+   "gloss_en": "A = B / C"
+  },
+  {
+   "root": "hag",
+   "pos": "P",
+   "domain": "h",
+   "arity": 2,
+   "gloss_ja": "AはBを数える",
+   "gloss_en": "A counts B"
+  },
+  {
+   "root": "hah",
+   "pos": "P",
+   "domain": "h",
+   "arity": 3,
+   "gloss_ja": "AはBをCの単位で測る",
+   "gloss_en": "A measures B in unit C"
+  },
+  {
+   "root": "hai",
+   "pos": "P",
+   "domain": "h",
+   "arity": 1,
+   "gloss_ja": "Aは増加する",
+   "gloss_en": "A increases"
+  },
+  {
+   "root": "haj",
+   "pos": "P",
+   "domain": "h",
+   "arity": 1,
+   "gloss_ja": "Aは減少する",
+   "gloss_en": "A decreases"
+  },
+  {
+   "root": "hia",
+   "pos": "N",
+   "domain": "h",
+   "arity": 0,
+   "gloss_ja": "数",
+   "gloss_en": "number"
+  },
+  {
+   "root": "hib",
+   "pos": "N",
+   "domain": "h",
+   "arity": 0,
+   "gloss_ja": "割合",
+   "gloss_en": "ratio"
+  },
+  {
+   "root": "hic",
+   "pos": "N",
+   "domain": "h",
+   "arity": 0,
+   "gloss_ja": "総量",
+   "gloss_en": "total"
+  },
+  {
+   "root": "hid",
+   "pos": "N",
+   "domain": "h",
+   "arity": 0,
+   "gloss_ja": "平均",
+   "gloss_en": "average"
+  },
+  {
+   "root": "hie",
+   "pos": "N",
+   "domain": "h",
+   "arity": 0,
+   "gloss_ja": "最大値",
+   "gloss_en": "maximum"
+  },
+  {
+   "root": "hif",
+   "pos": "N",
+   "domain": "h",
+   "arity": 0,
+   "gloss_ja": "最小値",
+   "gloss_en": "minimum"
+  },
+  {
+   "root": "hig",
+   "pos": "N",
+   "domain": "h",
+   "arity": 0,
+   "gloss_ja": "単位",
+   "gloss_en": "unit"
+  },
+  {
+   "root": "hqa",
+   "pos": "M",
+   "domain": "h",
+   "arity": 1,
+   "gloss_ja": "多い",
+   "gloss_en": "many/much"
+  },
+  {
+   "root": "hqb",
+   "pos": "M",
+   "domain": "h",
+   "arity": 1,
+   "gloss_ja": "少ない",
+   "gloss_en": "few/little"
+  },
+  {
+   "root": "hqc",
+   "pos": "M",
+   "domain": "h",
+   "arity": 1,
+   "gloss_ja": "大きい",
+   "gloss_en": "large"
+  },
+  {
+   "root": "hqd",
+   "pos": "M",
+   "domain": "h",
+   "arity": 1,
+   "gloss_ja": "小さい",
+   "gloss_en": "small"
+  },
+  {
+   "root": "hqe",
+   "pos": "M",
+   "domain": "h",
+   "arity": 1,
+   "gloss_ja": "十分な",
+   "gloss_en": "sufficient"
+  },
+  {
+   "root": "hqf",
+   "pos": "M",
+   "domain": "h",
+   "arity": 1,
+   "gloss_ja": "不足した",
+   "gloss_en": "insufficient"
+  },
+  {
+   "root": "hqg",
+   "pos": "M",
+   "domain": "h",
+   "arity": 1,
+   "gloss_ja": "無限の",
+   "gloss_en": "infinite"
+  },
+  {
+   "root": "iaa",
+   "pos": "P",
+   "domain": "i",
+   "arity": 2,
+   "gloss_ja": "AはBを作る",
+   "gloss_en": "A makes B"
+  },
+  {
+   "root": "iab",
+   "pos": "P",
+   "domain": "i",
+   "arity": 2,
+   "gloss_ja": "AはBを壊す",
+   "gloss_en": "A breaks B"
+  },
+  {
+   "root": "iac",
+   "pos": "P",
+   "domain": "i",
+   "arity": 3,
+   "gloss_ja": "AはBを組み合わせてCを作る",
+   "gloss_en": "A combines B into C"
+  },
+  {
+   "root": "iad",
+   "pos": "P",
+   "domain": "i",
+   "arity": 3,
+   "gloss_ja": "AはBをCとして使う",
+   "gloss_en": "A uses B as C"
+  },
+  {
+   "root": "iae",
+   "pos": "P",
+   "domain": "i",
+   "arity": 2,
+   "gloss_ja": "AはBを満たす",
+   "gloss_en": "A fills B"
+  },
+  {
+   "root": "iaf",
+   "pos": "P",
+   "domain": "i",
+   "arity": 2,
+   "gloss_ja": "AはBを取り除く",
+   "gloss_en": "A removes B"
+  },
+  {
+   "root": "iag",
+   "pos": "P",
+   "domain": "i",
+   "arity": 2,
+   "gloss_ja": "AはBを混ぜる",
+   "gloss_en": "A mixes B"
+  },
+  {
+   "root": "iah",
+   "pos": "P",
+   "domain": "i",
+   "arity": 2,
+   "gloss_ja": "AはBを変形する",
+   "gloss_en": "A deforms B"
+  },
+  {
+   "root": "iia",
+   "pos": "N",
+   "domain": "i",
+   "arity": 0,
+   "gloss_ja": "物体",
+   "gloss_en": "object"
+  },
+  {
+   "root": "iib",
+   "pos": "N",
+   "domain": "i",
+   "arity": 0,
+   "gloss_ja": "道具",
+   "gloss_en": "tool"
+  },
+  {
+   "root": "iic",
+   "pos": "N",
+   "domain": "i",
+   "arity": 0,
+   "gloss_ja": "材料",
+   "gloss_en": "material"
+  },
+  {
+   "root": "iid",
+   "pos": "N",
+   "domain": "i",
+   "arity": 0,
+   "gloss_ja": "容器",
+   "gloss_en": "container"
+  },
+  {
+   "root": "iie",
+   "pos": "N",
+   "domain": "i",
+   "arity": 0,
+   "gloss_ja": "機械",
+   "gloss_en": "machine"
+  },
+  {
+   "root": "iif",
+   "pos": "N",
+   "domain": "i",
+   "arity": 0,
+   "gloss_ja": "部品",
+   "gloss_en": "component"
+  },
+  {
+   "root": "iig",
+   "pos": "N",
+   "domain": "i",
+   "arity": 0,
+   "gloss_ja": "装置",
+   "gloss_en": "device"
+  },
+  {
+   "root": "iqa",
+   "pos": "M",
+   "domain": "i",
+   "arity": 1,
+   "gloss_ja": "固い",
+   "gloss_en": "hard"
+  },
+  {
+   "root": "iqb",
+   "pos": "M",
+   "domain": "i",
+   "arity": 1,
+   "gloss_ja": "柔らかい",
+   "gloss_en": "soft"
+  },
+  {
+   "root": "iqc",
+   "pos": "M",
+   "domain": "i",
+   "arity": 1,
+   "gloss_ja": "重い",
+   "gloss_en": "heavy"
+  },
+  {
+   "root": "iqd",
+   "pos": "M",
+   "domain": "i",
+   "arity": 1,
+   "gloss_ja": "軽い",
+   "gloss_en": "light"
+  },
+  {
+   "root": "iqe",
+   "pos": "M",
+   "domain": "i",
+   "arity": 1,
+   "gloss_ja": "透明な",
+   "gloss_en": "transparent"
+  },
+  {
+   "root": "iqf",
+   "pos": "M",
+   "domain": "i",
+   "arity": 1,
+   "gloss_ja": "壊れた",
+   "gloss_en": "broken"
+  },
+  {
+   "root": "jaa",
+   "pos": "P",
+   "domain": "j",
+   "arity": 2,
+   "gloss_ja": "AはBと協力する",
+   "gloss_en": "A cooperates with B"
+  },
+  {
+   "root": "jab",
+   "pos": "P",
+   "domain": "j",
+   "arity": 2,
+   "gloss_ja": "AはBと競う",
+   "gloss_en": "A competes with B"
+  },
+  {
+   "root": "jac",
+   "pos": "P",
+   "domain": "j",
+   "arity": 2,
+   "gloss_ja": "AはBを所有する",
+   "gloss_en": "A owns B"
+  },
+  {
+   "root": "jad",
+   "pos": "P",
+   "domain": "j",
+   "arity": 3,
+   "gloss_ja": "AはBにCを許可する",
+   "gloss_en": "A permits C to B"
+  },
+  {
+   "root": "jae",
+   "pos": "P",
+   "domain": "j",
+   "arity": 3,
+   "gloss_ja": "AはBにCを禁止する",
+   "gloss_en": "A prohibits C for B"
+  },
+  {
+   "root": "jaf",
+   "pos": "P",
+   "domain": "j",
+   "arity": 2,
+   "gloss_ja": "AはBを信頼する",
+   "gloss_en": "A trusts B"
+  },
+  {
+   "root": "jag",
+   "pos": "P",
+   "domain": "j",
+   "arity": 3,
+   "gloss_ja": "AはBにCを委任する",
+   "gloss_en": "A delegates C to B"
+  },
+  {
+   "root": "jah",
+   "pos": "P",
+   "domain": "j",
+   "arity": 2,
+   "gloss_ja": "AはBに責任を負う",
+   "gloss_en": "A is accountable to B"
+  },
+  {
+   "root": "jia",
+   "pos": "N",
+   "domain": "j",
+   "arity": 0,
+   "gloss_ja": "組織",
+   "gloss_en": "organization"
+  },
+  {
+   "root": "jib",
+   "pos": "N",
+   "domain": "j",
+   "arity": 0,
+   "gloss_ja": "集団",
+   "gloss_en": "group"
+  },
+  {
+   "root": "jic",
+   "pos": "N",
+   "domain": "j",
+   "arity": 0,
+   "gloss_ja": "役割",
+   "gloss_en": "role"
+  },
+  {
+   "root": "jid",
+   "pos": "N",
+   "domain": "j",
+   "arity": 0,
+   "gloss_ja": "規則",
+   "gloss_en": "rule"
+  },
+  {
+   "root": "jie",
+   "pos": "N",
+   "domain": "j",
+   "arity": 0,
+   "gloss_ja": "契約",
+   "gloss_en": "contract"
+  },
+  {
+   "root": "jif",
+   "pos": "N",
+   "domain": "j",
+   "arity": 0,
+   "gloss_ja": "権限",
+   "gloss_en": "authority"
+  },
+  {
+   "root": "jig",
+   "pos": "N",
+   "domain": "j",
+   "arity": 0,
+   "gloss_ja": "利用者",
+   "gloss_en": "user"
+  },
+  {
+   "root": "jin",
+   "pos": "N",
+   "domain": "j",
+   "arity": 0,
+   "gloss_ja": "主体",
+   "gloss_en": "agent"
+  },
+  {
+   "root": "jqa",
+   "pos": "M",
+   "domain": "j",
+   "arity": 1,
+   "gloss_ja": "公的な",
+   "gloss_en": "official"
+  },
+  {
+   "root": "jqb",
+   "pos": "M",
+   "domain": "j",
+   "arity": 1,
+   "gloss_ja": "私的な",
+   "gloss_en": "private"
+  },
+  {
+   "root": "jqc",
+   "pos": "M",
+   "domain": "j",
+   "arity": 1,
+   "gloss_ja": "正当な",
+   "gloss_en": "legitimate"
+  },
+  {
+   "root": "jqd",
+   "pos": "M",
+   "domain": "j",
+   "arity": 1,
+   "gloss_ja": "権限のある",
+   "gloss_en": "authorized"
+  },
+  {
+   "root": "jqe",
+   "pos": "M",
+   "domain": "j",
+   "arity": 1,
+   "gloss_ja": "信頼できる",
+   "gloss_en": "trustworthy"
+  },
+  {
+   "root": "jqf",
+   "pos": "M",
+   "domain": "j",
+   "arity": 1,
+   "gloss_ja": "友好的な",
+   "gloss_en": "friendly"
+  },
+  {
+   "root": "kaa",
+   "pos": "P",
+   "domain": "k",
+   "arity": 3,
+   "gloss_ja": "AはBをCへ送信する",
+   "gloss_en": "A sends B to C"
+  },
+  {
+   "root": "kab",
+   "pos": "P",
+   "domain": "k",
+   "arity": 2,
+   "gloss_ja": "AはBを計算する",
+   "gloss_en": "A computes B"
+  },
+  {
+   "root": "kac",
+   "pos": "P",
+   "domain": "k",
+   "arity": 2,
+   "gloss_ja": "AはBを受信する",
+   "gloss_en": "A receives B"
+  },
+  {
+   "root": "kad",
+   "pos": "P",
+   "domain": "k",
+   "arity": 3,
+   "gloss_ja": "AはBを場所Cに保存する",
+   "gloss_en": "A stores B at place C"
+  },
+  {
+   "root": "kae",
+   "pos": "P",
+   "domain": "k",
+   "arity": 3,
+   "gloss_ja": "AはBを場所Cから取得する",
+   "gloss_en": "A fetches B from place C"
+  },
+  {
+   "root": "kaf",
+   "pos": "P",
+   "domain": "k",
+   "arity": 3,
+   "gloss_ja": "AはCからBを検索する",
+   "gloss_en": "A searches C for B"
+  },
+  {
+   "root": "kag",
+   "pos": "P",
+   "domain": "k",
+   "arity": 3,
+   "gloss_ja": "AはBをCに変換する",
+   "gloss_en": "A converts B into C"
+  },
+  {
+   "root": "kah",
+   "pos": "P",
+   "domain": "k",
+   "arity": 2,
+   "gloss_ja": "AはBを圧縮する",
+   "gloss_en": "A compresses B"
+  },
+  {
+   "root": "kai",
+   "pos": "P",
+   "domain": "k",
+   "arity": 2,
+   "gloss_ja": "AはBを暗号化する",
+   "gloss_en": "A encrypts B"
+  },
+  {
+   "root": "kaj",
+   "pos": "P",
+   "domain": "k",
+   "arity": 2,
+   "gloss_ja": "AはBを検証する",
+   "gloss_en": "A verifies B"
+  },
+  {
+   "root": "kak",
+   "pos": "P",
+   "domain": "k",
+   "arity": 2,
+   "gloss_ja": "AはBを解析する",
+   "gloss_en": "A parses B"
+  },
+  {
+   "root": "kal",
+   "pos": "P",
+   "domain": "k",
+   "arity": 2,
+   "gloss_ja": "AはBを生成する",
+   "gloss_en": "A generates B"
+  },
+  {
+   "root": "kam",
+   "pos": "P",
+   "domain": "k",
+   "arity": 2,
+   "gloss_ja": "AはBを削除する",
+   "gloss_en": "A deletes B"
+  },
+  {
+   "root": "kia",
+   "pos": "N",
+   "domain": "k",
+   "arity": 0,
+   "gloss_ja": "関数",
+   "gloss_en": "function"
+  },
+  {
+   "root": "kib",
+   "pos": "N",
+   "domain": "k",
+   "arity": 0,
+   "gloss_ja": "変数",
+   "gloss_en": "variable"
+  },
+  {
+   "root": "kic",
+   "pos": "N",
+   "domain": "k",
+   "arity": 0,
+   "gloss_ja": "型",
+   "gloss_en": "type"
+  },
+  {
+   "root": "kid",
+   "pos": "N",
+   "domain": "k",
+   "arity": 0,
+   "gloss_ja": "モデル",
+   "gloss_en": "model"
+  },
+  {
+   "root": "kie",
+   "pos": "N",
+   "domain": "k",
+   "arity": 0,
+   "gloss_ja": "プログラム",
+   "gloss_en": "program"
+  },
+  {
+   "root": "kif",
+   "pos": "N",
+   "domain": "k",
+   "arity": 0,
+   "gloss_ja": "記録",
+   "gloss_en": "record"
+  },
+  {
+   "root": "kig",
+   "pos": "N",
+   "domain": "k",
+   "arity": 0,
+   "gloss_ja": "エラー",
+   "gloss_en": "error"
+  },
+  {
+   "root": "kih",
+   "pos": "N",
+   "domain": "k",
+   "arity": 0,
+   "gloss_ja": "入力",
+   "gloss_en": "input"
+  },
+  {
+   "root": "kii",
+   "pos": "N",
+   "domain": "k",
+   "arity": 0,
+   "gloss_ja": "出力",
+   "gloss_en": "output"
+  },
+  {
+   "root": "kin",
+   "pos": "N",
+   "domain": "k",
+   "arity": 0,
+   "gloss_ja": "データ",
+   "gloss_en": "data"
+  },
+  {
+   "root": "kip",
+   "pos": "N",
+   "domain": "k",
+   "arity": 0,
+   "gloss_ja": "ファイル",
+   "gloss_en": "file"
+  },
+  {
+   "root": "kqa",
+   "pos": "M",
+   "domain": "k",
+   "arity": 1,
+   "gloss_ja": "有効",
+   "gloss_en": "valid"
+  },
+  {
+   "root": "kqb",
+   "pos": "M",
+   "domain": "k",
+   "arity": 1,
+   "gloss_ja": "無効",
+   "gloss_en": "invalid"
+  },
+  {
+   "root": "kqc",
+   "pos": "M",
+   "domain": "k",
+   "arity": 1,
+   "gloss_ja": "完全な",
+   "gloss_en": "complete"
+  },
+  {
+   "root": "kqd",
+   "pos": "M",
+   "domain": "k",
+   "arity": 1,
+   "gloss_ja": "不完全な",
+   "gloss_en": "incomplete"
+  },
+  {
+   "root": "kqe",
+   "pos": "M",
+   "domain": "k",
+   "arity": 1,
+   "gloss_ja": "同期済みの",
+   "gloss_en": "synchronized"
+  },
+  {
+   "root": "kqf",
+   "pos": "M",
+   "domain": "k",
+   "arity": 1,
+   "gloss_ja": "暗号化された",
+   "gloss_en": "encrypted"
+  },
+  {
+   "root": "kqg",
+   "pos": "M",
+   "domain": "k",
+   "arity": 1,
+   "gloss_ja": "重複した",
+   "gloss_en": "duplicated"
+  },
+  {
+   "root": "laa",
+   "pos": "P",
+   "domain": "l",
+   "arity": 2,
+   "gloss_ja": "AとBは同値である",
+   "gloss_en": "A is equivalent to B"
+  },
+  {
+   "root": "lab",
+   "pos": "P",
+   "domain": "l",
+   "arity": 2,
+   "gloss_ja": "AとBは等しい",
+   "gloss_en": "A equals B"
+  },
+  {
+   "root": "lac",
+   "pos": "P",
+   "domain": "l",
+   "arity": 2,
+   "gloss_ja": "AならばB",
+   "gloss_en": "A implies B"
+  },
+  {
+   "root": "lad",
+   "pos": "P",
+   "domain": "l",
+   "arity": 2,
+   "gloss_ja": "AはBと矛盾する",
+   "gloss_en": "A contradicts B"
+  },
+  {
+   "root": "lae",
+   "pos": "P",
+   "domain": "l",
+   "arity": 2,
+   "gloss_ja": "AはBを証明する",
+   "gloss_en": "A proves B"
+  },
+  {
+   "root": "laf",
+   "pos": "P",
+   "domain": "l",
+   "arity": 2,
+   "gloss_ja": "AはBを反証する",
+   "gloss_en": "A refutes B"
+  },
+  {
+   "root": "lag",
+   "pos": "P",
+   "domain": "l",
+   "arity": 2,
+   "gloss_ja": "AはBを満たす",
+   "gloss_en": "A satisfies B"
+  },
+  {
+   "root": "lah",
+   "pos": "P",
+   "domain": "l",
+   "arity": 2,
+   "gloss_ja": "AはBと一致する",
+   "gloss_en": "A matches B"
+  },
+  {
+   "root": "lia",
+   "pos": "N",
+   "domain": "l",
+   "arity": 0,
+   "gloss_ja": "命題",
+   "gloss_en": "proposition"
+  },
+  {
+   "root": "lib",
+   "pos": "N",
+   "domain": "l",
+   "arity": 0,
+   "gloss_ja": "条件",
+   "gloss_en": "condition"
+  },
+  {
+   "root": "lic",
+   "pos": "N",
+   "domain": "l",
+   "arity": 0,
+   "gloss_ja": "前提",
+   "gloss_en": "premise"
+  },
+  {
+   "root": "lid",
+   "pos": "N",
+   "domain": "l",
+   "arity": 0,
+   "gloss_ja": "結論",
+   "gloss_en": "conclusion"
+  },
+  {
+   "root": "lie",
+   "pos": "N",
+   "domain": "l",
+   "arity": 0,
+   "gloss_ja": "証拠",
+   "gloss_en": "evidence"
+  },
+  {
+   "root": "lif",
+   "pos": "N",
+   "domain": "l",
+   "arity": 0,
+   "gloss_ja": "反例",
+   "gloss_en": "counterexample"
+  },
+  {
+   "root": "lqa",
+   "pos": "M",
+   "domain": "l",
+   "arity": 1,
+   "gloss_ja": "真の",
+   "gloss_en": "true"
+  },
+  {
+   "root": "lqb",
+   "pos": "M",
+   "domain": "l",
+   "arity": 1,
+   "gloss_ja": "偽の",
+   "gloss_en": "false"
+  },
+  {
+   "root": "lqc",
+   "pos": "M",
+   "domain": "l",
+   "arity": 1,
+   "gloss_ja": "必然の",
+   "gloss_en": "necessary (logical)"
+  },
+  {
+   "root": "lqd",
+   "pos": "M",
+   "domain": "l",
+   "arity": 1,
+   "gloss_ja": "可能な",
+   "gloss_en": "possible"
+  },
+  {
+   "root": "lqe",
+   "pos": "M",
+   "domain": "l",
+   "arity": 1,
+   "gloss_ja": "矛盾した",
+   "gloss_en": "contradictory"
+  },
+  {
+   "root": "lqf",
+   "pos": "M",
+   "domain": "l",
+   "arity": 1,
+   "gloss_ja": "妥当な",
+   "gloss_en": "valid (argument)"
+  },
+  {
+   "root": "maa",
+   "pos": "P",
+   "domain": "m",
+   "arity": 2,
+   "gloss_ja": "AはBを可能にする",
+   "gloss_en": "A enables B"
+  },
+  {
+   "root": "mab",
+   "pos": "P",
+   "domain": "m",
+   "arity": 2,
+   "gloss_ja": "AがBを引き起こす",
+   "gloss_en": "A causes B"
+  },
+  {
+   "root": "mac",
+   "pos": "P",
+   "domain": "m",
+   "arity": 2,
+   "gloss_ja": "AはBを妨げる",
+   "gloss_en": "A hinders B"
+  },
+  {
+   "root": "mad",
+   "pos": "P",
+   "domain": "m",
+   "arity": 2,
+   "gloss_ja": "AはBに影響する",
+   "gloss_en": "A affects B"
+  },
+  {
+   "root": "mae",
+   "pos": "P",
+   "domain": "m",
+   "arity": 2,
+   "gloss_ja": "AはBに依存する",
+   "gloss_en": "A depends on B"
+  },
+  {
+   "root": "maf",
+   "pos": "P",
+   "domain": "m",
+   "arity": 2,
+   "gloss_ja": "AはBを防ぐ",
+   "gloss_en": "A prevents B"
+  },
+  {
+   "root": "mag",
+   "pos": "P",
+   "domain": "m",
+   "arity": 1,
+   "gloss_ja": "Aは発生する",
+   "gloss_en": "A occurs"
+  },
+  {
+   "root": "mah",
+   "pos": "P",
+   "domain": "m",
+   "arity": 2,
+   "gloss_ja": "AはBを解決する",
+   "gloss_en": "A resolves B"
+  },
+  {
+   "root": "mai",
+   "pos": "P",
+   "domain": "m",
+   "arity": 1,
+   "gloss_ja": "Aは失敗する",
+   "gloss_en": "A fails"
+  },
+  {
+   "root": "maj",
+   "pos": "P",
+   "domain": "m",
+   "arity": 1,
+   "gloss_ja": "Aは成功する",
+   "gloss_en": "A succeeds"
+  },
+  {
+   "root": "mia",
+   "pos": "N",
+   "domain": "m",
+   "arity": 0,
+   "gloss_ja": "原因",
+   "gloss_en": "cause"
+  },
+  {
+   "root": "mib",
+   "pos": "N",
+   "domain": "m",
+   "arity": 0,
+   "gloss_ja": "効果",
+   "gloss_en": "effect"
+  },
+  {
+   "root": "mic",
+   "pos": "N",
+   "domain": "m",
+   "arity": 0,
+   "gloss_ja": "変化",
+   "gloss_en": "change"
+  },
+  {
+   "root": "mid",
+   "pos": "N",
+   "domain": "m",
+   "arity": 0,
+   "gloss_ja": "事象",
+   "gloss_en": "event"
+  },
+  {
+   "root": "mie",
+   "pos": "N",
+   "domain": "m",
+   "arity": 0,
+   "gloss_ja": "問題",
+   "gloss_en": "problem"
+  },
+  {
+   "root": "mif",
+   "pos": "N",
+   "domain": "m",
+   "arity": 0,
+   "gloss_ja": "解決策",
+   "gloss_en": "solution"
+  },
+  {
+   "root": "mqa",
+   "pos": "M",
+   "domain": "m",
+   "arity": 1,
+   "gloss_ja": "偶発的な",
+   "gloss_en": "accidental"
+  },
+  {
+   "root": "mqb",
+   "pos": "M",
+   "domain": "m",
+   "arity": 1,
+   "gloss_ja": "不可逆な",
+   "gloss_en": "irreversible"
+  },
+  {
+   "root": "mqc",
+   "pos": "M",
+   "domain": "m",
+   "arity": 1,
+   "gloss_ja": "可逆な",
+   "gloss_en": "reversible"
+  },
+  {
+   "root": "mqd",
+   "pos": "M",
+   "domain": "m",
+   "arity": 1,
+   "gloss_ja": "連鎖的な",
+   "gloss_en": "cascading"
+  },
+  {
+   "root": "mqe",
+   "pos": "M",
+   "domain": "m",
+   "arity": 1,
+   "gloss_ja": "安定した",
+   "gloss_en": "stable"
+  },
+  {
+   "root": "mqf",
+   "pos": "M",
+   "domain": "m",
+   "arity": 1,
+   "gloss_ja": "不安定な",
+   "gloss_en": "unstable"
+  },
+  {
+   "root": "naa",
+   "pos": "P",
+   "domain": "n",
+   "arity": 2,
+   "gloss_ja": "AはBを開始する",
+   "gloss_en": "A starts B"
+  },
+  {
+   "root": "nab",
+   "pos": "P",
+   "domain": "n",
+   "arity": 2,
+   "gloss_ja": "AはBを実行する",
+   "gloss_en": "A executes B"
+  },
+  {
+   "root": "nac",
+   "pos": "P",
+   "domain": "n",
+   "arity": 2,
+   "gloss_ja": "AはBを再開する",
+   "gloss_en": "A resumes B"
+  },
+  {
+   "root": "nad",
+   "pos": "P",
+   "domain": "n",
+   "arity": 2,
+   "gloss_ja": "AはBを停止する",
+   "gloss_en": "A stops B"
+  },
+  {
+   "root": "nae",
+   "pos": "P",
+   "domain": "n",
+   "arity": 2,
+   "gloss_ja": "AはBを一時停止する",
+   "gloss_en": "A pauses B"
+  },
+  {
+   "root": "naf",
+   "pos": "P",
+   "domain": "n",
+   "arity": 2,
+   "gloss_ja": "AはBを再試行する",
+   "gloss_en": "A retries B"
+  },
+  {
+   "root": "nag",
+   "pos": "P",
+   "domain": "n",
+   "arity": 3,
+   "gloss_ja": "AはBをCに設定する",
+   "gloss_en": "A sets B to C"
+  },
+  {
+   "root": "nah",
+   "pos": "P",
+   "domain": "n",
+   "arity": 2,
+   "gloss_ja": "AはBを監視する",
+   "gloss_en": "A monitors B"
+  },
+  {
+   "root": "nai",
+   "pos": "P",
+   "domain": "n",
+   "arity": 3,
+   "gloss_ja": "AはBをCに割り当てる",
+   "gloss_en": "A assigns B to C"
+  },
+  {
+   "root": "naj",
+   "pos": "P",
+   "domain": "n",
+   "arity": 2,
+   "gloss_ja": "AはBを呼び出す",
+   "gloss_en": "A invokes B"
+  },
+  {
+   "root": "nak",
+   "pos": "P",
+   "domain": "n",
+   "arity": 2,
+   "gloss_ja": "AはBを取り消す",
+   "gloss_en": "A cancels B"
+  },
+  {
+   "root": "nal",
+   "pos": "P",
+   "domain": "n",
+   "arity": 2,
+   "gloss_ja": "AはBを承認する",
+   "gloss_en": "A approves B"
+  },
+  {
+   "root": "nia",
+   "pos": "N",
+   "domain": "n",
+   "arity": 0,
+   "gloss_ja": "命令",
+   "gloss_en": "command"
+  },
+  {
+   "root": "nib",
+   "pos": "N",
+   "domain": "n",
+   "arity": 0,
+   "gloss_ja": "設定",
+   "gloss_en": "setting"
+  },
+  {
+   "root": "nic",
+   "pos": "N",
+   "domain": "n",
+   "arity": 0,
+   "gloss_ja": "手順",
+   "gloss_en": "procedure"
+  },
+  {
+   "root": "nid",
+   "pos": "N",
+   "domain": "n",
+   "arity": 0,
+   "gloss_ja": "処理",
+   "gloss_en": "task"
+  },
+  {
+   "root": "nie",
+   "pos": "N",
+   "domain": "n",
+   "arity": 0,
+   "gloss_ja": "信号",
+   "gloss_en": "signal"
+  },
+  {
+   "root": "nif",
+   "pos": "N",
+   "domain": "n",
+   "arity": 0,
+   "gloss_ja": "ログ",
+   "gloss_en": "log"
+  },
+  {
+   "root": "nig",
+   "pos": "N",
+   "domain": "n",
+   "arity": 0,
+   "gloss_ja": "閾値",
+   "gloss_en": "threshold"
+  },
+  {
+   "root": "nqa",
+   "pos": "M",
+   "domain": "n",
+   "arity": 1,
+   "gloss_ja": "実行中の",
+   "gloss_en": "running"
+  },
+  {
+   "root": "nqb",
+   "pos": "M",
+   "domain": "n",
+   "arity": 1,
+   "gloss_ja": "停止中の",
+   "gloss_en": "stopped"
+  },
+  {
+   "root": "nqc",
+   "pos": "M",
+   "domain": "n",
+   "arity": 1,
+   "gloss_ja": "待機中の",
+   "gloss_en": "waiting"
+  },
+  {
+   "root": "nqd",
+   "pos": "M",
+   "domain": "n",
+   "arity": 1,
+   "gloss_ja": "自動の",
+   "gloss_en": "automatic"
+  },
+  {
+   "root": "nqe",
+   "pos": "M",
+   "domain": "n",
+   "arity": 1,
+   "gloss_ja": "手動の",
+   "gloss_en": "manual"
+  },
+  {
+   "root": "nqf",
+   "pos": "M",
+   "domain": "n",
+   "arity": 1,
+   "gloss_ja": "優先の",
+   "gloss_en": "prioritized"
+  },
+  {
+   "root": "nqg",
+   "pos": "M",
+   "domain": "n",
+   "arity": 1,
+   "gloss_ja": "非同期の",
+   "gloss_en": "asynchronous"
+  },
+  {
+   "root": "oaa",
+   "pos": "P",
+   "domain": "o",
+   "arity": 1,
+   "gloss_ja": "Aは流れる",
+   "gloss_en": "A flows"
+  },
+  {
+   "root": "oab",
+   "pos": "P",
+   "domain": "o",
+   "arity": 1,
+   "gloss_ja": "Aは燃える",
+   "gloss_en": "A burns"
+  },
+  {
+   "root": "oac",
+   "pos": "P",
+   "domain": "o",
+   "arity": 1,
+   "gloss_ja": "Aは凍る",
+   "gloss_en": "A freezes"
+  },
+  {
+   "root": "oad",
+   "pos": "P",
+   "domain": "o",
+   "arity": 1,
+   "gloss_ja": "Aは溶ける",
+   "gloss_en": "A melts"
+  },
+  {
+   "root": "oae",
+   "pos": "P",
+   "domain": "o",
+   "arity": 1,
+   "gloss_ja": "Aは降る",
+   "gloss_en": "A falls (precipitates)"
+  },
+  {
+   "root": "oaf",
+   "pos": "P",
+   "domain": "o",
+   "arity": 2,
+   "gloss_ja": "AはBを汚染する",
+   "gloss_en": "A pollutes B"
+  },
+  {
+   "root": "oag",
+   "pos": "P",
+   "domain": "o",
+   "arity": 1,
+   "gloss_ja": "Aは光る",
+   "gloss_en": "A shines"
+  },
+  {
+   "root": "oah",
+   "pos": "P",
+   "domain": "o",
+   "arity": 1,
+   "gloss_ja": "Aは腐敗する",
+   "gloss_en": "A decays"
+  },
+  {
+   "root": "oia",
+   "pos": "N",
+   "domain": "o",
+   "arity": 0,
+   "gloss_ja": "地球",
+   "gloss_en": "earth"
+  },
+  {
+   "root": "oib",
+   "pos": "N",
+   "domain": "o",
+   "arity": 0,
+   "gloss_ja": "空",
+   "gloss_en": "sky"
+  },
+  {
+   "root": "oic",
+   "pos": "N",
+   "domain": "o",
+   "arity": 0,
+   "gloss_ja": "水",
+   "gloss_en": "water"
+  },
+  {
+   "root": "oid",
+   "pos": "N",
+   "domain": "o",
+   "arity": 0,
+   "gloss_ja": "火",
+   "gloss_en": "fire"
+  },
+  {
+   "root": "oie",
+   "pos": "N",
+   "domain": "o",
+   "arity": 0,
+   "gloss_ja": "空気",
+   "gloss_en": "air"
+  },
+  {
+   "root": "oif",
+   "pos": "N",
+   "domain": "o",
+   "arity": 0,
+   "gloss_ja": "土",
+   "gloss_en": "soil"
+  },
+  {
+   "root": "oig",
+   "pos": "N",
+   "domain": "o",
+   "arity": 0,
+   "gloss_ja": "天気",
+   "gloss_en": "weather"
+  },
+  {
+   "root": "oih",
+   "pos": "N",
+   "domain": "o",
+   "arity": 0,
+   "gloss_ja": "光",
+   "gloss_en": "light"
+  },
+  {
+   "root": "oii",
+   "pos": "N",
+   "domain": "o",
+   "arity": 0,
+   "gloss_ja": "季節",
+   "gloss_en": "season"
+  },
+  {
+   "root": "oij",
+   "pos": "N",
+   "domain": "o",
+   "arity": 0,
+   "gloss_ja": "エネルギー",
+   "gloss_en": "energy"
+  },
+  {
+   "root": "oqa",
+   "pos": "M",
+   "domain": "o",
+   "arity": 1,
+   "gloss_ja": "熱い",
+   "gloss_en": "hot"
+  },
+  {
+   "root": "oqb",
+   "pos": "M",
+   "domain": "o",
+   "arity": 1,
+   "gloss_ja": "冷たい",
+   "gloss_en": "cold"
+  },
+  {
+   "root": "oqc",
+   "pos": "M",
+   "domain": "o",
+   "arity": 1,
+   "gloss_ja": "明るい",
+   "gloss_en": "bright"
+  },
+  {
+   "root": "oqd",
+   "pos": "M",
+   "domain": "o",
+   "arity": 1,
+   "gloss_ja": "暗い",
+   "gloss_en": "dark"
+  },
+  {
+   "root": "oqe",
+   "pos": "M",
+   "domain": "o",
+   "arity": 1,
+   "gloss_ja": "湿った",
+   "gloss_en": "wet"
+  },
+  {
+   "root": "oqf",
+   "pos": "M",
+   "domain": "o",
+   "arity": 1,
+   "gloss_ja": "乾いた",
+   "gloss_en": "dry"
+  },
+  {
+   "root": "paa",
+   "pos": "P",
+   "domain": "p",
+   "arity": 3,
+   "gloss_ja": "AはBをCから買う",
+   "gloss_en": "A buys B from C"
+  },
+  {
+   "root": "pab",
+   "pos": "P",
+   "domain": "p",
+   "arity": 3,
+   "gloss_ja": "AはBをCに売る",
+   "gloss_en": "A sells B to C"
+  },
+  {
+   "root": "pac",
+   "pos": "P",
+   "domain": "p",
+   "arity": 3,
+   "gloss_ja": "AはBをCに支払う",
+   "gloss_en": "A pays B to C"
+  },
+  {
+   "root": "pad",
+   "pos": "P",
+   "domain": "p",
+   "arity": 2,
+   "gloss_ja": "AはBを消費する",
+   "gloss_en": "A consumes B"
+  },
+  {
+   "root": "pae",
+   "pos": "P",
+   "domain": "p",
+   "arity": 2,
+   "gloss_ja": "AはBを節約する",
+   "gloss_en": "A saves B"
+  },
+  {
+   "root": "paf",
+   "pos": "P",
+   "domain": "p",
+   "arity": 2,
+   "gloss_ja": "AはBに投資する",
+   "gloss_en": "A invests in B"
+  },
+  {
+   "root": "pag",
+   "pos": "P",
+   "domain": "p",
+   "arity": 3,
+   "gloss_ja": "AはBをCから借りる",
+   "gloss_en": "A borrows B from C"
+  },
+  {
+   "root": "pah",
+   "pos": "P",
+   "domain": "p",
+   "arity": 2,
+   "gloss_ja": "AはBを蓄積する",
+   "gloss_en": "A accumulates B"
+  },
+  {
+   "root": "pia",
+   "pos": "N",
+   "domain": "p",
+   "arity": 0,
+   "gloss_ja": "資源",
+   "gloss_en": "resource"
+  },
+  {
+   "root": "pib",
+   "pos": "N",
+   "domain": "p",
+   "arity": 0,
+   "gloss_ja": "価格",
+   "gloss_en": "price"
+  },
+  {
+   "root": "pic",
+   "pos": "N",
+   "domain": "p",
+   "arity": 0,
+   "gloss_ja": "費用",
+   "gloss_en": "cost"
+  },
+  {
+   "root": "pid",
+   "pos": "N",
+   "domain": "p",
+   "arity": 0,
+   "gloss_ja": "予算",
+   "gloss_en": "budget"
+  },
+  {
+   "root": "pie",
+   "pos": "N",
+   "domain": "p",
+   "arity": 0,
+   "gloss_ja": "市場",
+   "gloss_en": "market"
+  },
+  {
+   "root": "pif",
+   "pos": "N",
+   "domain": "p",
+   "arity": 0,
+   "gloss_ja": "在庫",
+   "gloss_en": "stock"
+  },
+  {
+   "root": "pig",
+   "pos": "N",
+   "domain": "p",
+   "arity": 0,
+   "gloss_ja": "手数料",
+   "gloss_en": "fee"
+  },
+  {
+   "root": "pih",
+   "pos": "N",
+   "domain": "p",
+   "arity": 0,
+   "gloss_ja": "資金",
+   "gloss_en": "funds"
+  },
+  {
+   "root": "pqa",
+   "pos": "M",
+   "domain": "p",
+   "arity": 1,
+   "gloss_ja": "高価な",
+   "gloss_en": "expensive"
+  },
+  {
+   "root": "pqb",
+   "pos": "M",
+   "domain": "p",
+   "arity": 1,
+   "gloss_ja": "安価な",
+   "gloss_en": "cheap"
+  },
+  {
+   "root": "pqc",
+   "pos": "M",
+   "domain": "p",
+   "arity": 1,
+   "gloss_ja": "希少な",
+   "gloss_en": "scarce"
+  },
+  {
+   "root": "pqd",
+   "pos": "M",
+   "domain": "p",
+   "arity": 1,
+   "gloss_ja": "豊富な",
+   "gloss_en": "abundant"
+  },
+  {
+   "root": "pqe",
+   "pos": "M",
+   "domain": "p",
+   "arity": 1,
+   "gloss_ja": "無料の",
+   "gloss_en": "free"
+  },
+  {
+   "root": "pqf",
+   "pos": "M",
+   "domain": "p",
+   "arity": 1,
+   "gloss_ja": "有料の",
+   "gloss_en": "paid"
+  }
+ ]
+}

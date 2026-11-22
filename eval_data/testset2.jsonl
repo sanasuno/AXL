@@ -1,0 +1,38 @@
+{"id": "N001", "category": "confidence", "tags": [], "ja": "たぶん田中さんは規則を学習するだろう。", "gold": ".cae> U3 jid @6", "alts": [], "ctx": []}
+{"id": "N002", "category": "confidence", "tags": [], "ja": "きっと佐藤さんは疲れている。", "gold": ".bqf U4 @8", "alts": [], "ctx": []}
+{"id": "N003", "category": "confidence", "tags": [], "ja": "あなたは契約を理解しているかもしれない。", "gold": ".cac U2 jie @4", "alts": [], "ctx": []}
+{"id": "N004", "category": "confidence", "tags": [], "ja": "危険が減少する可能性はほとんどない。", "gold": ".haj> eic @1", "alts": [], "ctx": []}
+{"id": "N005", "category": "confidence", "tags": [], "ja": "田中さんが規則を決定する確率は半々だ。", "gold": ".cag> U3 jid @5", "alts": [], "ctx": []}
+{"id": "N006", "category": "confidence", "tags": [], "ja": "確実に私は契約を知っている。", "gold": ".cad U1 jie @9", "alts": [".cad U1 jie"], "ctx": []}
+{"id": "N007", "category": "embed", "tags": [], "ja": "佐藤さんは私に、規則は新しいと言った。", "gold": ".dab< U4 U1 {aqa jid}", "alts": [], "ctx": []}
+{"id": "N008", "category": "embed", "tags": [], "ja": "私は、田中さんが契約を承認したと思う。", "gold": ".cab U1 {nal< U3 jie}", "alts": [".caa U1 {nal< U3 jie}"], "ctx": []}
+{"id": "N009", "category": "embed", "tags": [], "ja": "田中さんは、佐藤さんが問題を解決するだろうと予測している。", "gold": ".cah U3 {mah> U4 mie}", "alts": [], "ctx": []}
+{"id": "N010", "category": "embed", "tags": [], "ja": "私はあなたに、資金を節約すると約束した。", "gold": ".dae< U1 U2 {pae> U1 pih}", "alts": [], "ctx": []}
+{"id": "N011", "category": "embed", "tags": [], "ja": "あなたは、計画が重要だと知っている。", "gold": ".cad U2 {cqe cid}", "alts": [], "ctx": []}
+{"id": "N012", "category": "embed", "tags": [], "ja": "田中さんは私に、契約を説明したと通知した。", "gold": ".daf< U3 U1 {dai< U3 U1 jie}", "alts": [], "ctx": []}
+{"id": "N013", "category": "embed", "tags": [], "ja": "佐藤さんは、私が規則を学習していると信じている。", "gold": ".caa U4 {cae* U1 jid}", "alts": [], "ctx": []}
+{"id": "N014", "category": "embed", "tags": [], "ja": "私は佐藤さんに、問題が発生したと言った。", "gold": ".dab< U1 U4 {mag< mie}", "alts": [], "ctx": []}
+{"id": "N015", "category": "tense", "tags": [], "ja": "佐藤さんは契約を承認した。", "gold": ".nal< U4 jie", "alts": [], "ctx": []}
+{"id": "N016", "category": "tense", "tags": [], "ja": "私は田中さんを信頼するだろう。", "gold": ".jaf> U1 U3", "alts": [], "ctx": []}
+{"id": "N017", "category": "tense", "tags": [], "ja": "田中さんは今、私に規則を説明している。", "gold": ".dai* U3 U1 jid", "alts": [], "ctx": []}
+{"id": "N018", "category": "tense", "tags": [], "ja": "あなたはもう計画を決定してしまった。", "gold": ".cag^ U2 cid", "alts": [], "ctx": []}
+{"id": "N019", "category": "tense", "tags": [], "ja": "私は佐藤さんと協力していた。", "gold": ".jaa< U1 U4", "alts": [], "ctx": []}
+{"id": "N020", "category": "negation", "tags": ["slot_neg"], "ja": "あなたが恐れているのは危険ではない。", "gold": ".-2ead U2 eic", "alts": [], "ctx": []}
+{"id": "N021", "category": "negation", "tags": [], "ja": "田中さんは佐藤さんを信頼していなかった。", "gold": ".-jaf< U3 U4", "alts": [], "ctx": []}
+{"id": "N022", "category": "negation", "tags": ["slot_neg"], "ja": "契約を承認したのは田中さんではない。", "gold": ".-1nal< U3 jie", "alts": [".-1nal U3 jie"], "ctx": []}
+{"id": "N023", "category": "negation", "tags": [], "ja": "計画は重要でない。", "gold": ".-cqe cid", "alts": [], "ctx": []}
+{"id": "N024", "category": "negation", "tags": [], "ja": "契約は有効でない。", "gold": ".-kqa jie", "alts": [".kqb jie"], "ctx": []}
+{"id": "N025", "category": "hypothesis", "tags": [], "ja": "もし佐藤さんが契約を承認すれば、私は満足する。", "gold": "~lac {nal U4 jie} {eag U1 jie}", "alts": ["~lac {nal> U4 jie} {eag> U1 jie}"], "ctx": []}
+{"id": "N026", "category": "hypothesis", "tags": [], "ja": "田中さんが規則を理解しなければ、問題が発生する。", "gold": "~lac {-cac U3 jid} {mag> mie}", "alts": ["~lac {-cac U3 jid} {mag mie}"], "ctx": []}
+{"id": "N027", "category": "hypothesis", "tags": [], "ja": "もし資金が十分なら、私は市場に投資する。", "gold": "~lac {hqe pih} {paf U1 pie}", "alts": ["~lac {hqe pih} {paf> U1 pie}"], "ctx": []}
+{"id": "N028", "category": "response", "tags": [], "ja": "そうです。", "gold": "=y", "alts": [], "ctx": [{"ja": "あなたは契約を知っていますか。", "axl": "?cad U2 jie"}]}
+{"id": "N029", "category": "response", "tags": [], "ja": "違います。", "gold": "=n", "alts": [], "ctx": [{"ja": "田中さんは規則を学習しましたか。", "axl": "?cae< U3 jid"}]}
+{"id": "N030", "category": "response", "tags": ["ref"], "ja": "それで田中さんは問題を理解した。", "gold": ".mab %1 {cac< U3 mie}", "alts": [], "ctx": [{"ja": "佐藤さんは問題を解決した。", "axl": ".mah< U4 mie"}]}
+{"id": "N031", "category": "question", "tags": ["wh"], "ja": "田中さんは何を決定しましたか。", "gold": "?cag< U3", "alts": [], "ctx": []}
+{"id": "N032", "category": "question", "tags": ["wh"], "ja": "誰が契約を承認しましたか。", "gold": "?nal< _ jie", "alts": [], "ctx": []}
+{"id": "N033", "category": "command", "tags": [], "ja": "規則を学習してください。", "gold": "!cae U2 jid", "alts": [], "ctx": []}
+{"id": "N034", "category": "command", "tags": [], "ja": "私に契約を説明してください。", "gold": "!dai U2 U1 jie", "alts": [], "ctx": []}
+{"id": "N035", "category": "command", "tags": [], "ja": "田中さんを信頼しないでください。", "gold": "!-jaf U2 U3", "alts": [], "ctx": []}
+{"id": "N036", "category": "numeric", "tags": [], "ja": "4かける5は20だ。", "gold": ".hae 20 4 5", "alts": [], "ctx": [], "eval": true}
+{"id": "N037", "category": "numeric", "tags": [], "ja": "30分は1時間より短い。", "gold": ".haa 30'min 1'h", "alts": [], "ctx": [], "eval": true}
+{"id": "N038", "category": "numeric", "tags": [], "ja": "私は田中さんに2000円を支払うだろう。", "gold": ".pac> U1 2000'jpy U3", "alts": [], "ctx": []}

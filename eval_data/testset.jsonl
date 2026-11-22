@@ -1,0 +1,109 @@
+{"id": "T001", "category": "state", "tags": [], "ja": "水は冷たい。", "gold": ".oqb oic", "alts": [], "ctx": []}
+{"id": "T002", "category": "state", "tags": [], "ja": "火は熱い。", "gold": ".oqa oid", "alts": [], "ctx": []}
+{"id": "T003", "category": "state", "tags": [], "ja": "私は疲れている。", "gold": ".bqf U1", "alts": [], "ctx": []}
+{"id": "T004", "category": "state", "tags": [], "ja": "あなたは健康だ。", "gold": ".bqb U2", "alts": [], "ctx": []}
+{"id": "T005", "category": "state", "tags": [], "ja": "田中さんは若い。", "gold": ".bqe U3", "alts": [], "ctx": []}
+{"id": "T006", "category": "state", "tags": [], "ja": "計画は重要だ。", "gold": ".cqe cid", "alts": [], "ctx": []}
+{"id": "T007", "category": "state", "tags": [], "ja": "天気は悪い。", "gold": ".eqb oig", "alts": [], "ctx": []}
+{"id": "T008", "category": "state", "tags": [], "ja": "市場は不安定だ。", "gold": ".mqf pie", "alts": [], "ctx": []}
+{"id": "T009", "category": "state", "tags": [], "ja": "空は明るい。", "gold": ".oqc oib", "alts": [], "ctx": []}
+{"id": "T010", "category": "state", "tags": [], "ja": "佐藤さんは強い。", "gold": ".bqc U4", "alts": [], "ctx": []}
+{"id": "T011", "category": "transitive", "tags": [], "ja": "私はあなたを信頼する。", "gold": ".jaf U1 U2", "alts": [], "ctx": []}
+{"id": "T012", "category": "transitive", "tags": [], "ja": "田中さんは佐藤さんと協力する。", "gold": ".jaa U3 U4", "alts": [], "ctx": []}
+{"id": "T013", "category": "transitive", "tags": [], "ja": "動物は植物を食べる。", "gold": ".bad bid bie", "alts": [], "ctx": []}
+{"id": "T014", "category": "transitive", "tags": [], "ja": "私は計画を理解している。", "gold": ".cac U1 cid", "alts": [], "ctx": []}
+{"id": "T015", "category": "transitive", "tags": [], "ja": "あなたは理由を知っている。", "gold": ".cad U2 cif", "alts": [], "ctx": []}
+{"id": "T016", "category": "transitive", "tags": [], "ja": "私は利益を望む。", "gold": ".eac U1 eid", "alts": [], "ctx": []}
+{"id": "T017", "category": "transitive", "tags": [], "ja": "私は危険を恐れる。", "gold": ".ead U1 eic", "alts": [], "ctx": []}
+{"id": "T018", "category": "transitive", "tags": [], "ja": "田中さんは動物を好む。", "gold": ".eaa U3 bid", "alts": [], "ctx": []}
+{"id": "T019", "category": "transitive", "tags": [], "ja": "佐藤さんは危険を嫌う。", "gold": ".eab U4 eic", "alts": [], "ctx": []}
+{"id": "T020", "category": "transitive", "tags": [], "ja": "私は問題を解決する。", "gold": ".mah U1 mie", "alts": [".mah> U1 mie"], "ctx": []}
+{"id": "T021", "category": "transitive", "tags": [], "ja": "私は道具を使う。", "gold": ".iad U1 iib", "alts": [], "ctx": []}
+{"id": "T022", "category": "transitive", "tags": [], "ja": "田中さんは資金を蓄積する。", "gold": ".pah U3 pih", "alts": [], "ctx": []}
+{"id": "T023", "category": "transitive", "tags": [], "ja": "私は予算を節約する。", "gold": ".pae U1 pid", "alts": [], "ctx": []}
+{"id": "T024", "category": "transitive", "tags": [], "ja": "私は新しい言語を学習する。", "gold": ".cae U1 dia:aqa", "alts": [], "ctx": []}
+{"id": "T025", "category": "transitive", "tags": [], "ja": "私は市場に投資する。", "gold": ".paf U1 pie", "alts": [], "ctx": []}
+{"id": "T026", "category": "question", "tags": [], "ja": "あなたは疲れていますか。", "gold": "?bqf U2", "alts": [], "ctx": []}
+{"id": "T027", "category": "question", "tags": [], "ja": "あなたは理由を知っていますか。", "gold": "?cad U2 cif", "alts": [], "ctx": []}
+{"id": "T028", "category": "question", "tags": [], "ja": "田中さんは佐藤さんを信頼していますか。", "gold": "?jaf U3 U4", "alts": [], "ctx": []}
+{"id": "T029", "category": "question", "tags": [], "ja": "水は冷たいですか。", "gold": "?oqb oic", "alts": [], "ctx": []}
+{"id": "T030", "category": "question", "tags": [], "ja": "計画は成功しましたか。", "gold": "?maj< cid", "alts": [], "ctx": []}
+{"id": "T031", "category": "question", "tags": [], "ja": "あなたは危険を恐れていますか。", "gold": "?ead U2 eic", "alts": [], "ctx": []}
+{"id": "T032", "category": "question", "tags": [], "ja": "私に協力してくれますか。", "gold": "?jaa U2 U1", "alts": [], "ctx": []}
+{"id": "T033", "category": "question", "tags": [], "ja": "予算は十分ですか。", "gold": "?hqe pid", "alts": [], "ctx": []}
+{"id": "T034", "category": "question", "tags": [], "ja": "佐藤さんは動物が好きですか。", "gold": "?eaa U4 bid", "alts": [], "ctx": []}
+{"id": "T035", "category": "question", "tags": ["wh"], "ja": "あなたは何を考えていますか。", "gold": "?cab* U2", "alts": ["?cab U2"], "ctx": []}
+{"id": "T036", "category": "question", "tags": ["wh"], "ja": "誰が計画を決定しましたか。", "gold": "?cag< _ cid", "alts": [], "ctx": []}
+{"id": "T037", "category": "command", "tags": [], "ja": "私を信頼してください。", "gold": "!jaf U2 U1", "alts": [], "ctx": []}
+{"id": "T038", "category": "command", "tags": [], "ja": "問題を解決してください。", "gold": "!mah U2 mie", "alts": [], "ctx": []}
+{"id": "T039", "category": "command", "tags": [], "ja": "計画を説明してください。", "gold": "!dai U2 U1 cid", "alts": [], "ctx": []}
+{"id": "T040", "category": "command", "tags": [], "ja": "私に答えてください。", "gold": "!dac U2 U1", "alts": [], "ctx": []}
+{"id": "T041", "category": "command", "tags": [], "ja": "計画を覚えておいて。", "gold": "!caf U2 cid", "alts": [], "ctx": []}
+{"id": "T042", "category": "command", "tags": [], "ja": "水を節約してください。", "gold": "!pae U2 oic", "alts": [], "ctx": []}
+{"id": "T043", "category": "command", "tags": [], "ja": "田中さんを待ってください。", "gold": "!gaa U2 U3", "alts": [], "ctx": []}
+{"id": "T044", "category": "command", "tags": [], "ja": "危険を防いでください。", "gold": "!maf U2 eic", "alts": [], "ctx": []}
+{"id": "T045", "category": "command", "tags": [], "ja": "要求を承認してください。", "gold": "!nal U2 die", "alts": [], "ctx": []}
+{"id": "T046", "category": "command", "tags": [], "ja": "眠らないで。", "gold": "!-bae U2", "alts": [], "ctx": []}
+{"id": "T047", "category": "negation", "tags": [], "ja": "私は疲れていない。", "gold": ".-bqf U1", "alts": [], "ctx": []}
+{"id": "T048", "category": "negation", "tags": [], "ja": "水は冷たくない。", "gold": ".-oqb oic", "alts": [], "ctx": []}
+{"id": "T049", "category": "negation", "tags": [], "ja": "私は危険を恐れない。", "gold": ".-ead U1 eic", "alts": [], "ctx": []}
+{"id": "T050", "category": "negation", "tags": [], "ja": "田中さんは計画を知らない。", "gold": ".-cad U3 cid", "alts": [], "ctx": []}
+{"id": "T051", "category": "negation", "tags": [], "ja": "私はあなたを信頼しない。", "gold": ".-jaf U1 U2", "alts": [], "ctx": []}
+{"id": "T052", "category": "negation", "tags": [], "ja": "市場は安定していない。", "gold": ".-mqe pie", "alts": [".mqf pie"], "ctx": []}
+{"id": "T053", "category": "negation", "tags": [], "ja": "予算は十分でない。", "gold": ".-hqe pid", "alts": [], "ctx": []}
+{"id": "T054", "category": "negation", "tags": [], "ja": "計画は成功しなかった。", "gold": ".-maj< cid", "alts": [], "ctx": []}
+{"id": "T055", "category": "negation", "tags": ["slot_neg"], "ja": "私が信頼しているのは田中さんではない。", "gold": ".-2jaf U1 U3", "alts": [], "ctx": []}
+{"id": "T056", "category": "negation", "tags": ["slot_neg"], "ja": "私が好きなのは動物ではない。", "gold": ".-2eaa U1 bid", "alts": [], "ctx": []}
+{"id": "T057", "category": "negation", "tags": ["slot_neg"], "ja": "計画を決定したのは私ではない。", "gold": ".-1cag< U1 cid", "alts": [".-1cag U1 cid"], "ctx": []}
+{"id": "T058", "category": "tense", "tags": [], "ja": "私は計画を理解した。", "gold": ".cac< U1 cid", "alts": [], "ctx": []}
+{"id": "T059", "category": "tense", "tags": [], "ja": "田中さんは問題を解決するだろう。", "gold": ".mah> U3 mie", "alts": [], "ctx": []}
+{"id": "T060", "category": "tense", "tags": [], "ja": "私は今、計画を考えている。", "gold": ".cab* U1 cid", "alts": [], "ctx": []}
+{"id": "T061", "category": "tense", "tags": [], "ja": "田中さんはもう問題を解決してしまった。", "gold": ".mah^ U3 mie", "alts": [".mah< U3 mie"], "ctx": []}
+{"id": "T062", "category": "tense", "tags": [], "ja": "私は佐藤さんを待っている。", "gold": ".gaa* U1 U4", "alts": [], "ctx": []}
+{"id": "T063", "category": "tense", "tags": [], "ja": "私は危険を恐れていた。", "gold": ".ead< U1 eic", "alts": [], "ctx": []}
+{"id": "T064", "category": "tense", "tags": [], "ja": "変化が起こるだろう。", "gold": ".mag> mic", "alts": [], "ctx": []}
+{"id": "T065", "category": "tense", "tags": [], "ja": "私はあなたに答えた。", "gold": ".dac< U1 U2", "alts": [], "ctx": []}
+{"id": "T066", "category": "tense", "tags": [], "ja": "佐藤さんは目標を決定している最中だ。", "gold": ".cag* U4 cic", "alts": [], "ctx": []}
+{"id": "T067", "category": "tense", "tags": [], "ja": "私は計画を学習し終えた。", "gold": ".cae^ U1 cid", "alts": [".cae< U1 cid"], "ctx": []}
+{"id": "T068", "category": "embed", "tags": [], "ja": "私は、田中さんが問題を解決したと信じている。", "gold": ".caa U1 {mah< U3 mie}", "alts": [], "ctx": []}
+{"id": "T069", "category": "embed", "tags": [], "ja": "私は、計画が重要だと考える。", "gold": ".cab U1 {cqe cid}", "alts": [".caa U1 {cqe cid}"], "ctx": []}
+{"id": "T070", "category": "embed", "tags": [], "ja": "田中さんは、私が疲れていると言った。", "gold": ".dab< U3 _ {bqf U1}", "alts": [".dab< U3 U1 {bqf U1}"], "ctx": []}
+{"id": "T071", "category": "embed", "tags": [], "ja": "私はあなたに、計画は成功したと言った。", "gold": ".dab< U1 U2 {maj< cid}", "alts": [], "ctx": []}
+{"id": "T072", "category": "embed", "tags": [], "ja": "佐藤さんは、水は冷たいと知っている。", "gold": ".cad U4 {oqb oic}", "alts": [], "ctx": []}
+{"id": "T073", "category": "embed", "tags": [], "ja": "私は、あなたが危険を恐れていると思う。", "gold": ".cab U1 {ead U2 eic}", "alts": [".caa U1 {ead U2 eic}"], "ctx": []}
+{"id": "T074", "category": "embed", "tags": [], "ja": "私は、市場が不安定になると予測する。", "gold": ".cah U1 {mqf> pie}", "alts": [], "ctx": []}
+{"id": "T075", "category": "embed", "tags": [], "ja": "田中さんは私に、予算は十分だと通知した。", "gold": ".daf< U3 U1 {hqe pid}", "alts": [], "ctx": []}
+{"id": "T076", "category": "embed", "tags": [], "ja": "私はあなたに、問題を解決すると約束する。", "gold": ".dae U1 U2 {mah> U1 mie}", "alts": [], "ctx": []}
+{"id": "T077", "category": "embed", "tags": [], "ja": "私は、あなたが計画を理解していると信じている。", "gold": ".caa U1 {cac U2 cid}", "alts": [], "ctx": []}
+{"id": "T078", "category": "embed", "tags": [], "ja": "佐藤さんは田中さんに、水が必要かと尋ねた。", "gold": ".daa< U4 U3 {eqf oic}", "alts": [], "ctx": []}
+{"id": "T079", "category": "embed", "tags": [], "ja": "田中さんは私に、計画を説明すると約束した。", "gold": ".dae< U3 U1 {dai> U3 U1 cid}", "alts": [], "ctx": []}
+{"id": "T080", "category": "confidence", "tags": [], "ja": "たぶん計画は成功するだろう。", "gold": ".maj> cid @6", "alts": [], "ctx": []}
+{"id": "T081", "category": "confidence", "tags": [], "ja": "田中さんはおそらく疲れている。", "gold": ".bqf U3 @6", "alts": [], "ctx": []}
+{"id": "T082", "category": "confidence", "tags": [], "ja": "水はきっと冷たい。", "gold": ".oqb oic @8", "alts": [], "ctx": []}
+{"id": "T083", "category": "confidence", "tags": [], "ja": "田中さんは計画を知っているかもしれない。", "gold": ".cad U3 cid @4", "alts": [], "ctx": []}
+{"id": "T084", "category": "confidence", "tags": [], "ja": "市場が安定する可能性はほとんどない。", "gold": ".mqe> pie @1", "alts": [".mqe> pie @2"], "ctx": []}
+{"id": "T085", "category": "confidence", "tags": [], "ja": "計画が成功する確率は半々だ。", "gold": ".maj> cid @5", "alts": [], "ctx": []}
+{"id": "T086", "category": "confidence", "tags": [], "ja": "たぶん、あなたは危険を恐れている。", "gold": ".ead U2 eic @6", "alts": [], "ctx": []}
+{"id": "T087", "category": "confidence", "tags": [], "ja": "確実に予算は十分だ。", "gold": ".hqe pid @9", "alts": [".hqe pid"], "ctx": []}
+{"id": "T088", "category": "hypothesis", "tags": [], "ja": "もし計画が成功すれば、利益は大きい。", "gold": "~lac {maj cid} {hqc eid}", "alts": ["~lac {maj> cid} {hqc eid}"], "ctx": []}
+{"id": "T089", "category": "hypothesis", "tags": [], "ja": "田中さんが問題を解決しなければ、予算が不足する。", "gold": "~lac {-mah U3 mie} {hqf pid}", "alts": [], "ctx": []}
+{"id": "T090", "category": "hypothesis", "tags": [], "ja": "もし水が冷たければ、私は疲れていない。", "gold": "~lac {oqb oic} {-bqf U1}", "alts": [], "ctx": []}
+{"id": "T091", "category": "hypothesis", "tags": [], "ja": "仮に市場が不安定なら、危険が増える。", "gold": "~lac {mqf pie} {hai eic}", "alts": ["~lac {mqf pie} {hai> eic}"], "ctx": []}
+{"id": "T092", "category": "hypothesis", "tags": [], "ja": "もし私が計画を決定すれば、あなたは満足するだろう。", "gold": "~lac {cag U1 cid} {eag> U2 cid}", "alts": ["~lac {cag> U1 cid} {eag> U2 cid}", "~lac {cag U1 cid} {eag U2 cid}"], "ctx": []}
+{"id": "T093", "category": "hypothesis", "tags": [], "ja": "もし価格が安ければ、私は買う。", "gold": "~lac {pqb pib} {paa U1}", "alts": ["~lac {pqb pib} {paa> U1}"], "ctx": []}
+{"id": "T094", "category": "numeric", "tags": [], "ja": "3足す4は7だ。", "gold": ".hab 7 3 4", "alts": [], "ctx": [], "eval": true}
+{"id": "T095", "category": "numeric", "tags": [], "ja": "5キロメートルは5000メートルと等しい。", "gold": ".lab 5'km 5000'm", "alts": [], "ctx": [], "eval": true}
+{"id": "T096", "category": "numeric", "tags": [], "ja": "10分は30秒より長い。", "gold": ".hac 10'min 30's", "alts": [], "ctx": [], "eval": true}
+{"id": "T097", "category": "numeric", "tags": [], "ja": "私は500円を払った。", "gold": ".pac< U1 500'jpy", "alts": [], "ctx": []}
+{"id": "T098", "category": "numeric", "tags": [], "ja": "私はあなたに1000円を支払う。", "gold": ".pac U1 1000'jpy U2", "alts": [".pac> U1 1000'jpy U2"], "ctx": []}
+{"id": "T099", "category": "numeric", "tags": [], "ja": "2キログラムは500グラムより重い。", "gold": ".hac 2'kg 500'g", "alts": [], "ctx": [], "eval": true}
+{"id": "T100", "category": "numeric", "tags": [], "ja": "2026年11月20日は2026年11月21日より前だ。", "gold": ".gab &2026-11-20 &2026-11-21", "alts": [], "ctx": [], "eval": true}
+{"id": "T101", "category": "numeric", "tags": [], "ja": "数は増加している。", "gold": ".hai* hia", "alts": [], "ctx": []}
+{"id": "T102", "category": "numeric", "tags": [], "ja": "費用は減少した。", "gold": ".haj< pic", "alts": [], "ctx": []}
+{"id": "T103", "category": "numeric", "tags": [], "ja": "200円は80円より大きい。", "gold": ".hac 200'jpy 80'jpy", "alts": [], "ctx": [], "eval": true}
+{"id": "T104", "category": "response", "tags": [], "ja": "はい。", "gold": "=y", "alts": [], "ctx": [{"ja": "あなたは疲れていますか。", "axl": "?bqf U2"}]}
+{"id": "T105", "category": "response", "tags": [], "ja": "いいえ。", "gold": "=n", "alts": [], "ctx": [{"ja": "あなたは疲れていますか。", "axl": "?bqf U2"}]}
+{"id": "T106", "category": "response", "tags": [], "ja": "わかりません。", "gold": "=u", "alts": [], "ctx": [{"ja": "計画は成功しましたか。", "axl": "?maj< cid"}]}
+{"id": "T107", "category": "response", "tags": ["ref"], "ja": "それで私は満足した。", "gold": ".mab %1 {eag< U1 mie}", "alts": [], "ctx": [{"ja": "田中さんは問題を解決した。", "axl": ".mah< U3 mie"}]}
+{"id": "T108", "category": "response", "tags": ["ref"], "ja": "それが原因で、私は疲れている。", "gold": ".mab %1 {bqf U1}", "alts": [], "ctx": [{"ja": "水は冷たい。", "axl": ".oqb oic"}]}
+{"id": "T109", "category": "response", "tags": ["ref"], "ja": "それが問題だ。", "gold": ".aba %1 mie", "alts": [], "ctx": [{"ja": "予算は不足している。", "axl": ".hqf pid"}]}
