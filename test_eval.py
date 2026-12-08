@@ -98,7 +98,7 @@ class TestPrompts(unittest.TestCase):
             self.assertIn(root, a)
         for s in ("U1=私", "# タスク: encode", "## 例", "@9"):
             self.assertIn(s, a)
-        self.assertEqual(a.count("\nAXL: "), len(shots) + sum(len(s["ctx"]) for s in shots))
+        self.assertEqual(a.count("\nAXL: ") + a.count("\n  AXL: "), len(shots) + sum(len(s["ctx"]) for s in shots))
         dec = ev.system_prompt(cond, "decode", shots)
         self.assertIn("# タスク: decode", dec)
         # encode examples go Japanese -> AXL, decode examples AXL -> Japanese

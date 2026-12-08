@@ -205,6 +205,8 @@ FEWSHOT = [
     I("confidence", "たぶん佐藤さんは契約を知っている。", ".cad U4 jie @6"),
     I("hypothesis", "もし規則が重要なら、私は規則を学習する。", "~lac {cqe jid} {cae U1 jid}"),
     I("numeric", "3キロメートルは3000メートルと等しい。", ".lab 3'km 3000'm", eval=True),
+    I("response", "それで田中さんは満足した。", ".mab %1 {eag< U3 jie}",
+      ctx=[("佐藤さんは契約を所有している。", ".jac U4 jie")], tags=["ref"]),
     I("state", "規則は古い。", ".aqb jid"),
     I("negation", "私が信頼しているのはあなたではない。", ".-2jaf U1 U2", tags=["slot_neg"]),
     I("tense", "田中さんは契約を所有していた。", ".jac< U3 jie"),
@@ -250,8 +252,6 @@ FEWSHOT = [
     I("question", "佐藤さんは何を学習していますか。", "?cae* U4", tags=["wh"]),
     I("question", "誰が規則を知っていますか。", "?cad _ jid", tags=["wh"]),
     # ---- response / ref
-    I("response", "それで田中さんは満足した。", ".mab %1 {eag< U3 jie}",
-      ctx=[("佐藤さんは契約を所有している。", ".jac U4 jie")], tags=["ref"]),
     I("response", "それが規則だ。", ".aba %1 jid",
       ctx=[("田中さんは規則を決定した。", ".cag< U3 jid")], tags=["ref"]),
     # ---- 否定の焦点: 主語なら -1、目的語なら -2
