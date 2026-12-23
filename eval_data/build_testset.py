@@ -196,19 +196,19 @@ TEST2 = [
 ]
 
 FEWSHOT = [
+    I("negation", "私が信頼しているのはあなたではない。", ".-2jaf U1 U2", tags=["slot_neg"]),
     I("state", "土は湿っている。", ".oqe oif"),
-    I("transitive", "私は田中さんを信頼する。", ".jaf U1 U3"),
     I("question", "田中さんは健康ですか。", "?bqb U3"),
     I("command", "規則を説明してください。", "!dai U2 U1 jid"),
     I("negation", "田中さんは危険を知らない。", ".-cad U3 eic"),
     I("embed", "佐藤さんは、田中さんが疲れていると言った。", ".dab< U4 _ {bqf U3}"),
     I("confidence", "たぶん佐藤さんは契約を知っている。", ".cad U4 jie @6"),
-    I("hypothesis", "もし規則が重要なら、私は規則を学習する。", "~lac {cqe jid} {cae U1 jid}"),
-    I("numeric", "3キロメートルは3000メートルと等しい。", ".lab 3'km 3000'm", eval=True),
+    I("hypothesis", "もし田中さんが規則を決定すれば、私は満足するだろう。", "~lac {cag U3 jid} {eag> U1 jid}"),
+    I("embed", "私はあなたに、規則を説明すると約束する。", ".dae U1 U2 {dai> U1 U2 jid}"),
     I("response", "それで田中さんは満足した。", ".mab %1 {eag< U3 jie}",
       ctx=[("佐藤さんは契約を所有している。", ".jac U4 jie")], tags=["ref"]),
     I("state", "規則は古い。", ".aqb jid"),
-    I("negation", "私が信頼しているのはあなたではない。", ".-2jaf U1 U2", tags=["slot_neg"]),
+    I("transitive", "私は田中さんを信頼する。", ".jaf U1 U3"),
     I("tense", "田中さんは契約を所有していた。", ".jac< U3 jie"),
     I("transitive", "私は規則を学習する。", ".cae U1 jid"),
     I("transitive", "あなたは佐藤さんと競っている。", ".jab* U2 U4"),
@@ -227,10 +227,10 @@ FEWSHOT = [
     I("confidence", "計画が失敗する確率は半々だ。", ".mai> cid @5"),
     # ---- embed: 埋め込み節の内側にも時制を書く
     I("embed", "私は、佐藤さんが契約を理解したと信じている。", ".caa U1 {cac< U4 jie}"),
-    I("embed", "私はあなたに、規則を説明すると約束する。", ".dae U1 U2 {dai> U1 U2 jid}"),
+    I("numeric", "3キロメートルは3000メートルと等しい。", ".lab 3'km 3000'm", eval=True),
     I("embed", "佐藤さんは私に、契約は古いと通知した。", ".daf< U4 U1 {aqb jie}"),
     I("embed", "私は、田中さんが規則を学習していると思う。", ".cab U1 {cae* U3 jid}"),
-    I("hypothesis", "もし田中さんが規則を決定すれば、私は満足するだろう。", "~lac {cag U3 jid} {eag> U1 jid}"),
+    I("hypothesis", "もし規則が重要なら、私は規則を学習する。", "~lac {cqe jid} {cae U1 jid}"),
     # ---- tense / negation: `-` は否定、過去は `<`
     I("negation", "田中さんは規則を学習しなかった。", ".-cae< U3 jid"),
     I("negation", "私は佐藤さんを待たなかった。", ".-gaa< U1 U4"),
